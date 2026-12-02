@@ -3,7 +3,7 @@ import { PrintCommand } from 'xcprinter'
 
 export default class extends BridgeComponent {
   static component = 'bluetooth'
-  static targets = ['list', 'filter']
+  static targets = ['list', 'filter', 'search']
   static values = {
     template: { type: String, default: 'bluetooth-item' },
     init: { type: Boolean, default: false },
@@ -47,7 +47,6 @@ export default class extends BridgeComponent {
           }
         }
       } else if (data.state === 'disconnected') {
-        this.listTarget.classList.add('bluetooth-list')
         this.#search()
       }
     })
@@ -80,10 +79,13 @@ export default class extends BridgeComponent {
   // 搜索蓝牙设备
   search(e) {
     console.debug('do search')
-    const item = e.currentTarget
+    this.#search()
+  }
+
+  #search(item) {
     this.listTarget.classList.add('bluetooth-list')
-    item.dataset.action = 'click->bridge-bluetooth#hide'
-    const svg = item.querySelector('use')
+    this.searchTarget.dataset.action = 'click->bridge-bluetooth#hide'
+    const svg = this.searchTarget.querySelector('use')
     svg.setAttribute('href', svg.href.baseVal.replace('down', 'up'))
     if (this.hasFilterTarget) {
       if (!this.filterTarget.dataset.action) {
@@ -92,10 +94,6 @@ export default class extends BridgeComponent {
       this.filterTarget.classList.remove('display-none')
     }
 
-    this.#search()
-  }
-
-  #search() {
     this.send('search', {}, (msg) => {
       console.debug(msg)
       const data = msg.data
