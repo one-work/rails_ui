@@ -1,0 +1,13 @@
+<%# form / total —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="total" class="box">
+  <div class="field has-addons">
+    <p class="control"><a class="button is-static">成本</a></p>
+    <p class="control"><input class="input" data-total-target="reduce" value="100" data-action="input->total#updateReduce"></p>
+    <p class="control"><a class="button is-static">+ 利润</a></p>
+    <p class="control"><input class="input" data-total-target="profit" value="20" data-action="input->total#updateProfit"></p>
+    <p class="control"><a class="button is-static">= 总价</a></p>
+    <p class="control"><input class="input" data-total-target="total" value="120" data-action="input->total#updateTotal"></p>
+  </div>
+</div>
+<% end %>

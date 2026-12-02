@@ -1,0 +1,10 @@
+<%# form / button-to —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="box">
+  <input id="bt_source" class="input" value="13800000000" placeholder="身份信息">
+  <form data-controller="button-to" data-button-to-mappings-value='{"identity":"bt_source"}' class="mt-3" action="#" method="get">
+    <input type="hidden" name="identity" value="">
+    <button type="submit" class="button is-link is-light">提交（提交时拷贝上方的值）</button>
+  </form>
+</div>
+<% end %>

@@ -1,0 +1,8 @@
+<%# com / app —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="box">
+  <p>当前页面的 <code>&lt;body&gt;</code> 已由 <code>layouts/_application_head</code> 写上
+     <code>data-controller="app"</code>，因此组件始终处于已连接状态。</p>
+  <p class="is-size-7">试试在地址后加 <code>?auth_token=demo</code> 再访问，加载后参数会被自动清理。</p>
+</div>
+<% end %>

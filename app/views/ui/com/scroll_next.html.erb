@@ -1,0 +1,10 @@
+<%# com / scroll-next —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="box">
+  <div data-controller="scroll-next" class="notification is-primary is-light">
+    第一屏
+    <button data-action="click->scroll-next#next" class="button is-small">到下一屏</button>
+  </div>
+  <div class="notification is-info is-light mt-2">第二屏（scrollIntoView 的目标）</div>
+</div>
+<% end %>

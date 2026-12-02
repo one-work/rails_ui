@@ -1,0 +1,15 @@
+<%# form / input-select —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+  <div class="notification is-warning is-light">
+    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
+    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
+    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
+  </div>
+  <template>
+<form data-controller="input-select" class="panel is-border" action="#" method="get">
+  <input type="hidden" data-input-select-target="input" name="state">
+  <a class="panel-block" data-value="draft" data-action="click->input-select#select">草稿</a>
+  <a class="panel-block" data-value="published" data-action="click->input-select#select">已发布</a>
+</form>
+  </template>
+<% end %>

@@ -1,0 +1,8 @@
+<%# form / indeterminate —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="box">
+  <label class="checkbox">
+    <input type="checkbox" data-controller="indeterminate" data-indeterminate-partial-value="true"> 部分选中的全选框
+  </label>
+</div>
+<% end %>

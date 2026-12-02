@@ -1,0 +1,14 @@
+<%# bulma / menu-popup —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="menu box">
+  <p class="menu-label">鼠标悬停一级菜单</p>
+  <ul class="menu-list"><li>
+    <div data-controller="menu-popup" class="dropdown pop-right">
+      <div class="dropdown-trigger" data-menu-popup-target="trigger"><a class="menu-item">组织管理 ▸</a></div>
+      <div class="dropdown-menu" data-menu-popup-target="aim">
+        <div class="dropdown-content"><a class="dropdown-item">部门</a><a class="dropdown-item">成员</a></div>
+      </div>
+    </div>
+  </li></ul>
+</div>
+<% end %>

@@ -1,0 +1,4 @@
+<%# 文档站专用：antv 图表分组不在 application.js 的默认注册里，只在图表页加载 %>
+<% if controller_name == 'antv' %>
+  <%= javascript_include_tag 'antv', 'data-turbo-track': 'reload' %>
+<% end %>

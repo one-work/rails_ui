@@ -1,0 +1,10 @@
+<%# form / enter —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="enter" class="box">
+  <input class="input" value="初始为禁用" disabled>
+  <div class="buttons mt-2">
+    <button data-action="click->enter#open" class="button is-small is-link is-light">启用</button>
+    <button data-action="click->enter#close" class="button is-small">禁用</button>
+  </div>
+</div>
+<% end %>

@@ -1,0 +1,20 @@
+<%# com / showcase —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+  <div class="notification is-warning is-light">
+    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
+    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
+    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
+  </div>
+  <template>
+<div data-controller="showcase" class="box">
+  <div data-showcase-target="window" class="image is-128x128" style="position:relative">
+    <img data-index="0" src="/icon.png" style="position:absolute;inset:0;z-index:1" alt="图一">
+    <img data-index="1" src="/icon.png" style="position:absolute;inset:0;z-index:0" alt="图二">
+  </div>
+  <div class="tags mt-2">
+    <a class="tag is-border" data-index="0" data-action="mouseover->showcase#show">图一</a>
+    <a class="tag" data-index="1" data-action="mouseover->showcase#show">图二</a>
+  </div>
+</div>
+  </template>
+<% end %>

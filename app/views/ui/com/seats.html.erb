@@ -1,0 +1,12 @@
+<%# com / seats —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<form data-controller="seats" data-seats-target="form" class="box">
+  <p class="is-size-7 mb-2">勾选座位：</p>
+  <div class="tags">
+    <label class="checkbox mr-3" data-seat-no="A1"><input type="checkbox" data-action="change->seats#choose"> A1</label>
+    <label class="checkbox mr-3" data-seat-no="A2"><input type="checkbox" data-action="change->seats#choose"> A2</label>
+    <label class="checkbox" data-seat-no="B1"><input type="checkbox" data-action="change->seats#choose"> B1</label>
+  </div>
+  <p>已选：<strong data-seats-target="price"></strong></p>
+</form>
+<% end %>

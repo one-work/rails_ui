@@ -1,0 +1,8 @@
+<%# com / time —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<table class="table is-narrow">
+  <tr><th>原始 ISO 文本</th><td><time data-controller="time">2026-12-02T15:04:05+08:00</time></td></tr>
+  <tr><th>data-format="human"</th><td><time data-controller="time" data-format="human" data-value="2026-12-02T15:04:05+08:00"></time></td></tr>
+  <tr><th>locale="DATETIME_FULL"</th><td><time data-controller="time" data-time-locale-value="DATETIME_FULL" data-value="2026-12-02T15:04:05+08:00"></time></td></tr>
+</table>
+<% end %>

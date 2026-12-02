@@ -1,0 +1,14 @@
+<%# com / slide —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="slide" class="slide box">
+  <div class="slide-container" data-slide-target="container">
+    <figure data-index="0" class="image is-active" data-action="touchmove->slide#move:passive touchend->slide#end:passive">
+      <img src="/icon.png" alt="第一张"><figcaption>第一张（左右滑动切换）</figcaption>
+    </figure>
+    <figure data-index="1" data-action="touchmove->slide#move:passive touchend->slide#end:passive">
+      <img src="/icon.png" alt="第二张"><figcaption>第二张</figcaption>
+    </figure>
+  </div>
+  <div class="slide-dot" data-slide-target="dot"><span class="icon"></span><span class="icon"></span></div>
+</div>
+<% end %>

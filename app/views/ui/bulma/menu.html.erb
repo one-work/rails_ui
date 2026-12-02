@@ -1,0 +1,11 @@
+<%# bulma / menu —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="menu" class="menu as-side box">
+  <p class="menu-label">点击切换选中项</p>
+  <ul class="menu-list">
+    <li><a class="menu-item is-active" data-action="click->menu#enter">组件总览</a></li>
+    <li><a class="menu-item" data-action="click->menu#enter">表单组件</a></li>
+    <li><a class="menu-item" data-action="click->menu#enter">Bulma 组件</a></li>
+  </ul>
+</div>
+<% end %>

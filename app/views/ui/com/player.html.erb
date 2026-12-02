@@ -1,0 +1,16 @@
+<%# com / player —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+  <div class="notification is-warning is-light">
+    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
+    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
+    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
+  </div>
+  <template>
+<figure data-controller="player" class="box">
+  <audio data-player-target="media" src="/demo.mp3" controls></audio>
+  <progress data-player-target="progress" class="progress is-small mt-2" value="0" max="100"></progress>
+  <figure data-player-target="cover" class="image is-64x64 animate-clockwise"></figure>
+  <button data-action="click->player#toggle" data-player-target="hide" class="button is-small">播放 / 暂停</button>
+</figure>
+  </template>
+<% end %>

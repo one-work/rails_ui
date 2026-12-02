@@ -1,0 +1,12 @@
+<%# form / check —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div id="check_demo" data-controller="check" data-check-container-value="check_demo" class="box">
+  <label class="checkbox"><input type="checkbox" data-check-target="all" value="item"
+        data-action="change->check#toggleAll"> 全选</label>
+  <span id="check_total" class="tag is-info is-light ml-3"></span>
+  <hr class="divider">
+  <label class="checkbox mr-4"><input type="checkbox" name="item[1]" value="1"> 记录一</label>
+  <label class="checkbox mr-4"><input type="checkbox" name="item[2]" value="2"> 记录二</label>
+  <label class="checkbox"><input type="checkbox" name="item[3]" value="3"> 记录三</label>
+</div>
+<% end %>

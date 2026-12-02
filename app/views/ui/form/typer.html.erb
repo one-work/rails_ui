@@ -1,0 +1,16 @@
+<%# form / typer —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+  <div class="notification is-warning is-light">
+    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
+    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
+    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
+  </div>
+  <template>
+<div data-controller="typer" data-typer-url-value="/users/search" class="panel is-border">
+  <div class="panel-block"><input class="input" data-typer-target="input" name="q" placeholder="输入姓名搜索"></div>
+  <input type="hidden" data-typer-target="value" name="user_id">
+  <div data-typer-target="content"></div>
+  <a class="panel-block" data-id="7" data-name="张三" data-action="click->typer#choose">张三</a>
+</div>
+  </template>
+<% end %>

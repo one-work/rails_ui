@@ -1,0 +1,10 @@
+<%# bulma / auto-active —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="menu box">
+  <p class="menu-label">当前页自动高亮</p>
+  <ul class="menu-list">
+    <li><a data-controller="auto-active" href="/ui/bulma/auto_active" class="menu-item">本页（会被加上 is-active）</a></li>
+    <li><a data-controller="auto-active" href="/ui" class="menu-item">组件总览</a></li>
+  </ul>
+</div>
+<% end %>

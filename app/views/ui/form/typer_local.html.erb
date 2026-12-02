@@ -1,0 +1,12 @@
+<%# form / typer-local —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="typer-local" class="panel is-border">
+  <div class="panel-block"><input class="input" data-typer-local-target="input" placeholder="输入「研」或「设」试试"></div>
+  <input type="hidden" data-typer-local-target="value" name="organ_id">
+  <div data-typer-local-target="container">
+    <a class="panel-block" data-name="设计部" data-id="1"><span data-typer-local-target="content">设计部</span></a>
+    <a class="panel-block" data-name="研发部" data-id="2"><span data-typer-local-target="content">研发部</span></a>
+    <a class="panel-block" data-name="运营部" data-id="3"><span data-typer-local-target="content">运营部</span></a>
+  </div>
+</div>
+<% end %>

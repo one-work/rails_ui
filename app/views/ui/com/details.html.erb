@@ -1,0 +1,13 @@
+<%# com / details —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="content">
+  <details data-controller="details" class="details as-boxed" open>
+    <summary>纯 CSS 组件层</summary>
+    <p>样式来自 bulma/expand/accordion.scss 的 .details，去掉原生 marker 并绘制箭头。</p>
+  </details>
+  <details data-controller="details" class="details as-boxed mt-2">
+    <summary>Stimulus 行为层</summary>
+    <p>展开其中一个会自动收起同级的另一个。</p>
+  </details>
+</div>
+<% end %>

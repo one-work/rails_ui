@@ -1,0 +1,23 @@
+<%# com / preview —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+  <div class="notification is-warning is-light">
+    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
+    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
+    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
+  </div>
+  <template>
+<div data-controller="preview" class="box">
+  <div data-preview-target="window" class="images">
+    <figure class="image is-64x64 is-inline-block" data-index="0" data-title="图标一" data-action="click->preview#show"><img src="/icon.png" alt="图一"></figure>
+    <figure class="image is-64x64 is-inline-block" data-index="1" data-title="图标二" data-action="click->preview#show"><img src="/icon.png" alt="图二"></figure>
+  </div>
+  <div class="modal as-preview">
+    <div class="modal-background" data-action="click->preview#hide"></div>
+    <div class="modal-content"><img data-preview-target="preview" src="/icon.png" alt="预览"></div>
+    <button class="modal-prev button" data-action="click->preview#prev">上一张</button>
+    <button class="modal-next button" data-action="click->preview#next">下一张</button>
+    <button class="modal-close is-large" data-action="click->preview#hide"></button>
+  </div>
+</div>
+  </template>
+<% end %>

@@ -1,0 +1,99 @@
+<%# 组件文档页框架：作为 partial layout 使用，示例内容由 yield 注入；复用 app/stylesheets 的 .content / .table / .tags / .box / .highlighter-rouge %>
+<% c = component %>
+<div class="content">
+  <nav class="breadcrumb is-small" aria-label="breadcrumbs">
+    <ul>
+      <li><%= link_to '组件总览', ui_root_path %></li>
+      <li><a><%= Ui::ComponentCatalog::GROUP_LABELS[c[:group]] %></a></li>
+      <li class="is-active"><a><%= c[:identifier] %></a></li>
+    </ul>
+  </nav>
+
+  <h1 class="title is-4 mb-2"><%= c[:identifier] %></h1>
+  <p class="subtitle is-6"><%= c[:title] %></p>
+
+  <div class="tags mb-3">
+    <span class="tag is-light"><%= c[:source] %></span>
+    <% if c[:registered] %>
+      <span class="tag is-success is-light">已注册</span>
+    <% else %>
+      <span class="tag is-warning is-light">未在分组文件中注册</span>
+    <% end %>
+    <% if c[:bundle].present? %>
+      <span class="tag is-info is-light">额外入口：<%= c[:bundle] %></span>
+    <% end %>
+  </div>
+
+  <p><%= c[:summary] %></p>
+
+  <h2 class="title is-5 mt-5">属性参考</h2>
+  <table class="table is-bordered is-striped is-narrow is-fullwidth">
+    <tbody>
+      <tr><th class="width-max-content">注册名</th><td><code>data-controller="<%= c[:identifier] %>"</code></td></tr>
+      <tr><th>Targets</th><td><%= c[:targets].presence&.join(', ') || '—' %></td></tr>
+      <tr><th>Values</th><td><%= c[:values].presence&.join(', ') || '—' %></td></tr>
+      <tr><th>Classes</th><td><%= c[:classes].presence&.join(', ') || '—' %></td></tr>
+      <tr><th>Outlets</th><td><%= c[:outlets].presence&.join(', ') || '—' %></td></tr>
+      <tr><th>Actions / 方法</th><td><%= c[:actions].presence&.join(', ') || '—' %></td></tr>
+    </tbody>
+  </table>
+  <p class="is-size-7">Targets / Values / Classes / Outlets / 方法名直接解析自 <%= c[:source] %>；
+    <code>connect</code>、<code>disconnect</code>、<code>initialize</code> 为 Stimulus 生命周期钩子，
+    其余方法可通过 <code>data-action="事件-&gt;<%= c[:identifier] %>#方法"</code> 调用。</p>
+
+  <h2 class="title is-5 mt-5">最小用法</h2>
+  <div class="highlighter-rouge"><pre class="highlight"><code><%= raw c[:snippet] %></code></pre></div>
+
+  <h2 class="title is-5 mt-5"><%= c[:live] ? '实时示例' : '结构示例' %></h2>
+  <% unless c[:live] %>
+    <p class="is-size-7">该组件需要外部 JS 运行时或服务端接口，示例以结构示意方式呈现；
+      页面不会真正挂载该 controller，避免在无依赖环境下报错。</p>
+  <% end %>
+  <div class="box as-demo">
+    <%= yield %>
+  </div>
+
+  <h2 class="title is-5 mt-5">复用的 stylesheets 组件</h2>
+  <% if c[:css].any? %>
+    <div class="tags">
+      <% c[:css].first(14).each do |name| %>
+        <span class="tag <%= 'is-info is-light' if c[:css_custom].include?(name) %> <%= 'is-danger is-light' if c[:css_missing].include?(name) %>"><code><%= name %></code></span>
+      <% end %>
+      <% if c[:css].size > 14 %><span class="tag is-light">+<%= c[:css].size - 14 %></span><% end %>
+    </div>
+    <p class="is-size-7">蓝色为 rails_ui 二开 / 新增的组件类（<code>as-*</code>、<code>has-*</code>、<code>expand/</code> 等），灰色为 Bulma 原生类；两者都来自 <code>app/stylesheets</code>。</p>
+    <% if c[:css_missing].any? %>
+      <p class="is-size-7 has-text-danger">红色类来自 stylesheets 源码，但当前未被 <code>_index.scss</code>
+        <code>@forward</code>，因此未编译进 <code>application.css</code>；本示例中的呈现可能退化为纯 HTML。</p>
+    <% end %>
+  <% else %>
+    <p>本示例只使用 Bulma 原生类与 data 属性（该 controller 没有同名 CSS 类）。</p>
+  <% end %>
+
+  <% if c[:usage].present? || c[:usage_code].present? %>
+    <h2 class="title is-5 mt-5">work 项目中的真实用法</h2>
+    <% if c[:usage].present? %><p class="is-size-7"><code><%= c[:usage] %></code></p><% end %>
+    <% if c[:usage_code].present? %>
+      <div class="highlighter-rouge"><pre class="highlight"><code><%= raw c[:usage_code] %></code></pre></div>
+    <% end %>
+  <% end %>
+
+  <% if c[:note].present? %>
+    <h2 class="title is-5 mt-5">备注</h2>
+    <div class="notification is-warning is-light"><%= raw c[:note] %></div>
+  <% end %>
+
+  <hr class="divider">
+  <div class="level is-mobile">
+    <div class="level-left">
+      <% if c[:prev] %>
+        <%= link_to "← #{c[:prev][2]}", send("ui_#{c[:prev][0]}_#{c[:prev][1]}_path"), class: 'button is-small is-text' %>
+      <% end %>
+    </div>
+    <div class="level-right">
+      <% if c[:next] %>
+        <%= link_to "#{c[:next][2]} →", send("ui_#{c[:next][0]}_#{c[:next][1]}_path"), class: 'button is-small is-text' %>
+      <% end %>
+    </div>
+  </div>
+</div>

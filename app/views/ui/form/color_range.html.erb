@@ -1,0 +1,14 @@
+<%# form / color-range —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div id="color_range_demo">
+  <div class="box mb-3" style="background: var(--admin-menu, hsl(210, 70%, 45%)); color: white">主题色预览（--admin-menu）</div>
+  <div data-controller="color-range" data-color-range-id-value="color_range_demo" class="color-input">
+    <label class="label is-size-7">色相</label>
+    <input type="range" min="0" max="360" value="210" data-color-range-target="hue" data-action="input->color-range#hue" class="is-fullwidth">
+    <label class="label is-size-7">饱和度</label>
+    <input type="range" min="0" max="100" value="70" data-color-range-target="saturation" data-action="input->color-range#saturation" class="is-fullwidth">
+    <label class="label is-size-7">亮度</label>
+    <input type="range" min="0" max="100" value="45" data-color-range-target="lightness" data-action="input->color-range#lightness" class="is-fullwidth">
+  </div>
+</div>
+<% end %>

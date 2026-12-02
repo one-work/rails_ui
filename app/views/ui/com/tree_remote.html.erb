@@ -1,0 +1,14 @@
+<%# com / tree-remote —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+  <div class="notification is-warning is-light">
+    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
+    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
+    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
+  </div>
+  <template>
+<table class="table is-narrow"><tbody>
+  <tr id="node_1" data-controller="tree-remote" data-tree-remote-target="item"><td><a data-action="click->tree-remote#collapse"><svg class="icon"><use href="#caret-down"></use></svg></a> 节点 1</td></tr>
+  <tr id="node_1_1"><td>子节点（collapse 会移除）</td></tr>
+</tbody></table>
+  </template>
+<% end %>

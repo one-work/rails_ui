@@ -18,3 +18,24 @@
   * 对 scss 源码进行了语法上的精简，为了更方便阅读源码；
   * 对 css 代码逻辑进行了更适配于 rails partial 拆分的适应性开发（也就是尽量在 layout 层定义 class 的特点）
 
+## Stimulus 组件文档站
+
+所有 stimulus 组件都有对应的文档与示例页（共 125 个：122 个已注册组件 + 3 个未注册的历史组件）。
+
+* 入口：`/ui`，左侧目录按 `app/javascripts/stimulus` 的分组展开；
+* 文档数据：`app/controllers/ui/component_catalog.rb`，其中 Targets / Values / Classes / Outlets / 方法名解析自控制器源码；
+* 控制器：`app/controllers/ui/<分组>_controller.rb`，每个组件一个 action；
+* 示例视图：`app/views/ui/<分组>/<action>.html.erb`，页面内含最小用法、实时示例（或结构示意）、复用的样式类、work 项目内的真实用法与备注；视图用 `<%= render layout: 'ui/base/component', locals: { component: @component } do %>` 包裹，示例 HTML 直接写在块内，由版式中的 `<%= yield %>` 注入，无需先 `capture` 成变量；
+* 离线文档：`docs/STIMULUS.md`；
+* 公共版式：`app/views/ui/base/_component.html.erb`、`_nav.html.erb`。
+
+约定：
+
+* 示例只复用 `app/stylesheets`（嵌套子模块）中的 Bulma 原生类与二开组件类，不改动样式源码；页面会列出本例用到的类，并标出尚未编译进 `application.css` 的孤儿类；
+* `app/javascript/application.js` 默认只注册 com / form / bulma / channels / turbo 五组；antv 由 `app/views/ui/base/_head_extra_js.html.erb` 在图表页额外引入 `antv.js`，wx / qy / douyin / calendar 需要宿主应用自行引入对应入口；
+* 依赖微信、企业微信、地图、Action Cable、SSE 等外部运行时的组件，示例用 `<template>` 展示结构，避免文档站在无依赖环境下报错；
+* 注册名不是 CSS 类名（例如 `menu-popup` 对应 `.dropdown.pop-right`），示例一律写 `data-controller` 并搭配 stylesheets 的类；
+* action 名不能与 ActionController 内部方法冲突，因此 `dispatch` 组件的示例路径是 `/ui/com/dispatch_event`。
+
+新增组件时：在 `app/javascripts/stimulus/<分组>.js` 注册 → 补充 `Ui::ComponentCatalog::CATALOG` → 加 controller action、路由与示例视图 → 更新 `docs/STIMULUS.md`。
+

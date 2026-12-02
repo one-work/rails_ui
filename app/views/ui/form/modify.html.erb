@@ -1,0 +1,10 @@
+<%# form / modify —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="modify" data-modify-step-value="0.5" class="box">
+  <div class="field has-addons">
+    <p class="control"><button type="button" class="button" data-action="click->modify#minus">−</button></p>
+    <p class="control"><input class="input" data-modify-target="input" value="1" step="0.5"></p>
+    <p class="control"><button type="button" class="button is-link" data-action="click->modify#plus">＋</button></p>
+  </div>
+</div>
+<% end %>

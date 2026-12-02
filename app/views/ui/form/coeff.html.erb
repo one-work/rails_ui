@@ -1,0 +1,14 @@
+<%# form / coeff —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="coeff" class="box">
+  <div class="field has-addons">
+    <p class="control"><a class="button is-static">单价</a></p>
+    <p class="control"><input class="input" data-coeff-target="single" value="12.5" data-action="input->coeff#updateSingle"></p>
+    <p class="control"><a class="button is-static">×</a></p>
+    <p class="control"><input class="input" data-coeff-target="quantity" value="2" data-action="input->coeff#updateQuantity"></p>
+    <p class="control"><a class="button is-static">=</a></p>
+    <p class="control"><input class="input" data-coeff-target="total" value="25.00" data-action="input->coeff#updateTotal"></p>
+  </div>
+  <p class="is-size-7">改任意一个输入框，另外两个会跟着更新。</p>
+</div>
+<% end %>

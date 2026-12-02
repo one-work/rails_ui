@@ -1,0 +1,14 @@
+<%# com / choice —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="choice" class="box">
+  <input type="hidden" name="tag_ids[]" data-choice-target="template">
+  <span data-choice-target="tag" class="tag is-primary display-none"><span></span></span>
+  <button class="button is-small" data-action="click->choice#toggle">选择标签</button>
+  <div data-choice-target="list" class="dropdown-menu display-none">
+    <a class="dropdown-item" data-id="1" data-title="设计" data-action="click->choice#select">设计</a>
+    <a class="dropdown-item" data-id="2" data-title="研发" data-action="click->choice#select">研发</a>
+    <a class="dropdown-item" data-id="3" data-title="运营" data-action="click->choice#select">运营</a>
+  </div>
+  <div data-choice-target="overlay" class="display-none" data-action="click->choice#close"></div>
+</div>
+<% end %>

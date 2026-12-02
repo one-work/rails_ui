@@ -1,0 +1,9 @@
+<%# com / animate-scroll —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="animate-scroll" data-animate-scroll-speed-value="40" class="box" style="height:110px; overflow:hidden">
+  <div data-animate-scroll-target="scroll" class="content">
+    <p>纯 CSS 动画 + Stimulus 只负责计算距离和时长。</p><p>鼠标移入可暂停，移出后回到顶部。</p>
+    <p>复用 bulma/animation/scroll.scss 的 .has-animate-scrollUp。</p><p>这一行用来把内容撑到 100px 以上。</p>
+  </div>
+</div>
+<% end %>

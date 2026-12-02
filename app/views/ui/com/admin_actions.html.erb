@@ -1,0 +1,11 @@
+<%# com / admin-actions —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="box">
+  <p class="is-size-7 mb-2">挂载后会把下面这个占位元素替换成表单（action 指向 /org/admin/shortcuts/42）：</p>
+  <template id="template_admin_actions">
+    <form class="button_to" method="post"><button class="button is-small is-link is-light">生成快捷入口</button></form>
+  </template>
+  <div id="shortcut_demo" class="notification is-light">占位元素</div>
+  <div data-controller="admin-actions" data-admin-actions-data-value='{"shortcut_demo":"42"}'></div>
+</div>
+<% end %>

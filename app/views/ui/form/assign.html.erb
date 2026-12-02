@@ -1,0 +1,10 @@
+<%# form / assign —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div class="box">
+  <label class="label">源输入框</label>
+  <input class="input" data-controller="assign" data-assign-goal-value="assign_goal"
+         data-action="input->assign#commit" placeholder="在这里输入">
+  <label class="label mt-3">目标字段（只读）</label>
+  <input class="input" id="assign_goal" name="record[value]" readonly placeholder="值会被同步过来">
+</div>
+<% end %>

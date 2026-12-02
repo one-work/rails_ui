@@ -1,10 +1,20 @@
+<%# 组件目录：由 Ui::ComponentCatalog 驱动 %>
 <div data-controller="menu" class="menu p-3">
-  <div class="menu-label">基础</div>
-  <div class="menu-list">
-
-  </div>
-  <div class="menu-label">模块</div>
-  <div class="menu-list">
-
-  </div>
+  <p class="menu-label">rails_ui 文档</p>
+  <ul class="menu-list">
+    <li><%= link_to '组件总览', ui_root_path, class: 'menu-item', data: { controller: 'auto-active' } %></li>
+  </ul>
+<% Ui::ComponentCatalog.groups.each do |group, items| %>
+  <details class="details" <%= 'open' if controller_name == group.to_s %>>
+    <summary class="menu-label"><%= Ui::ComponentCatalog::GROUP_LABELS[group] %> · <%= items.size %></summary>
+    <ul class="menu-list">
+      <% items.each do |item| %>
+        <li>
+          <%= link_to item[:title], send("ui_#{group}_#{item[:action]}_path"),
+                      class: 'menu-item', data: { controller: 'auto-active' } %>
+        </li>
+      <% end %>
+    </ul>
+  </details>
+<% end %>
 </div>

@@ -1,0 +1,5 @@
+<%# antv / antv-pie —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="antv-pie" style="height:280px"
+       data-antv-pie-data-value='[{"category":"设计","value":35},{"category":"研发","value":45},{"category":"运营","value":20}]'></div>
+<% end %>

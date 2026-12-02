@@ -1,0 +1,16 @@
+<%# com / show —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<table class="table is-fullwidth is-hoverable">
+  <tbody>
+    <tr data-controller="show">
+      <td>把鼠标移到这一行</td>
+      <td><span data-show-target="item" class="tag is-link visibility-hidden">编辑</span>
+          <span data-show-target="item" class="tag is-danger visibility-hidden">删除</span></td>
+    </tr>
+    <tr data-controller="show">
+      <td>另一行</td>
+      <td><span data-show-target="item" class="tag is-link visibility-hidden">编辑</span></td>
+    </tr>
+  </tbody>
+</table>
+<% end %>

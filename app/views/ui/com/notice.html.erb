@@ -1,0 +1,8 @@
+<%# com / notice —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
+<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<div data-controller="notice" data-notice-duration-value="12" class="notification is-info is-light has-animate-auto-fade">
+  <button class="delete" data-action="click->notice#close"></button>
+  这条通知会在 12 秒后淡出，下面的进度条同步递减。
+  <progress data-notice-target="progress" class="progress is-small mt-2" value="100" max="100"></progress>
+</div>
+<% end %>
