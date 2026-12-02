@@ -46,6 +46,9 @@ export default class extends BridgeComponent {
             this.#enableButton()
           }
         }
+      } else if (data.state === 'disconnected') {
+        this.listTarget.classList.add('bluetooth-list')
+        this.#search()
       }
     })
   }
@@ -89,6 +92,10 @@ export default class extends BridgeComponent {
       this.filterTarget.classList.remove('display-none')
     }
 
+    this.#search()
+  }
+
+  #search() {
     this.send('search', {}, (msg) => {
       console.debug(msg)
       const data = msg.data
