@@ -82,7 +82,7 @@ export default class extends BridgeComponent {
     this.#search()
   }
 
-  #search(item) {
+  #search() {
     this.listTarget.classList.add('bluetooth-list')
     this.searchTarget.dataset.action = 'click->bridge-bluetooth#hide'
     const svg = this.searchTarget.querySelector('use')
