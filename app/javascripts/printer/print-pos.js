@@ -11,7 +11,6 @@ export default class extends Controller {
 
   connect() {
     this.element.dataset.add('controller', 'bridge-bluetooth')
-    this.element.dataset.add('controller', 'bridge-overflow-menu')
 
     const button = document.getElementById(this.element.dataset.buttonId)
     if (button) {

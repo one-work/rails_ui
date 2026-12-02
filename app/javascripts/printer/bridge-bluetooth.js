@@ -3,7 +3,7 @@ import { PrintCommand } from 'xcprinter'
 
 export default class extends BridgeComponent {
   static component = 'bluetooth'
-  static targets = ['list', 'filter']
+  static targets = ['list', 'button', 'filter', 'search']
   static values = {
     template: { type: String, default: 'bluetooth-item' },
     init: { type: Boolean, default: false },
@@ -30,7 +30,7 @@ export default class extends BridgeComponent {
               this.#doConnect(item)
             }
           } else {
-            this.renderDevice(data)
+            this.renderDevice(data, this.listTarget)
           }
         } else if (this.hasInitValue && data.state !== 'connected') {
           console.debug('发起初始连接！')
@@ -41,11 +41,15 @@ export default class extends BridgeComponent {
               this.#enableButton()
             }
           })
+        } else if (this.hasButtonTarget) {
+          this.renderDevice(data, this.buttonTarget)
         } else {
           if (data.state === 'connected') {
             this.#enableButton()
           }
         }
+      } else if (data.state === 'disconnected') {
+        this.#search()
       }
     })
   }
@@ -77,10 +81,13 @@ export default class extends BridgeComponent {
   // 搜索蓝牙设备
   search(e) {
     console.debug('do search')
-    const item = e.currentTarget
+    this.#search()
+  }
+
+  #search() {
     this.listTarget.classList.add('bluetooth-list')
-    item.dataset.action = 'click->bridge-bluetooth#hide'
-    const svg = item.querySelector('use')
+    this.searchTarget.dataset.action = 'click->bridge-bluetooth#hide'
+    const svg = this.searchTarget.querySelector('use')
     svg.setAttribute('href', svg.href.baseVal.replace('down', 'up'))
     if (this.hasFilterTarget) {
       if (!this.filterTarget.dataset.action) {
@@ -96,7 +103,7 @@ export default class extends BridgeComponent {
         const item = this.listTarget.querySelector(`:scope > [data-address='${data.device.address}']`)
         if (item) {
         } else {
-          this.renderDevice(data.device)
+          this.renderDevice(data.device, this.listTarget)
         }
       }
     })
@@ -215,7 +222,7 @@ export default class extends BridgeComponent {
     this.print(data)
   }
 
-  renderDevice(device) {
+  renderDevice(device, list) {
     const template = document.getElementById(this.templateValue)
     if (!template) { return }
 
@@ -236,7 +243,7 @@ export default class extends BridgeComponent {
     const content = fragment.querySelector('span')
     content.innerText = device.name
 
-    this.listTarget.appendChild(fragment)
+    list.appendChild(fragment)
     return item
   }
 
@@ -251,13 +258,17 @@ export default class extends BridgeComponent {
       text = state
     }
 
-    item.dataset.action = 'click->bridge-bluetooth#disconnectDevice'
+    if (this.hasListTarget) {
+      item.dataset.action = 'click->bridge-bluetooth#disconnectDevice'
+    }
     item.classList.add('background-light')
     item.querySelector('.media-right').innerText = text
   }
 
   #inactiveItem(item) {
-    item.dataset.action = 'click->bridge-bluetooth#connectDevice'
+    if (this.hasListTarget) {
+      item.dataset.action = 'click->bridge-bluetooth#connectDevice'
+    }
     item.classList.remove('background-light')
     item.querySelector('.media-right').innerText = ''
   }
