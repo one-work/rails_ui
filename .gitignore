@@ -1,7 +1,4 @@
 .bundle/
-docs/*
-# 组件离线文档需要随仓库发布
-!docs/STIMULUS.md
 db/
 node_modules/
 log/*.log
