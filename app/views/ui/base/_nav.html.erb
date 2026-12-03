@@ -15,7 +15,9 @@
             <div class="fixed-grid has-6-cols">
               <div class="grid">
                 <% items.each do |item| %>
-                  <li><%= link_to item, class: 'menu-item', data: { controller: 'auto-active' } %></li>
+                  <%= link_to({ controller: group, action: item }, data: { action: 'menu-popup#enter' }, class: 'cell button is-fullwidth') do %>
+                    <span><%= item %></span>
+                  <% end %>
                 <% end %>
               </div>
             </div>
