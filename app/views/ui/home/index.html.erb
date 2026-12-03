@@ -53,7 +53,6 @@
     <% Ui::ComponentCatalog.groups.each do |group, items| %>
       <div class="card has-fade-start">
         <div class="card-content">
-          <p class="title is-6"><%= link_to Ui::ComponentCatalog.group_labels[group], send("ui_#{group}_#{items.first[:action]}_path") %></p>
           <p class="subtitle is-7"><%= Ui::ComponentCatalog.group_intro[group] %></p>
           <div class="tags">
             <% if items.size > 6 %><span class="tag">+<%= items.size - 6 %></span><% end %>
