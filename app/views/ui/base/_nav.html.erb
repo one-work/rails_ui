@@ -15,8 +15,8 @@
               <div class="fixed-grid has-6-cols">
                 <div class="grid">
                   <% items.each do |item| %>
-                    <%= link_to("/ui/#{item}", data: { action: 'menu-popup#enter' }, class: 'cell button is-fullwidth') do %>
-                      <span><%= item %></span>
+                    <%= link_to("/ui/#{item[:name]}", data: { action: 'menu-popup#enter' }, class: 'cell button is-fullwidth') do %>
+                      <span><%= item[:name] %></span>
                     <% end %>
                   <% end %>
                 </div>

@@ -2,19 +2,10 @@
   <h1 class="title is-4 mb-2"><%= component[:identifier] %></h1>
   <p class="subtitle is-6"><%= component[:title] %></p>
 
-  <div class="tags mb-3">
-    <span class="tag is-light"><%= component[:source] %></span>
-    <% if component[:registered] %>
-      <span class="tag is-success is-light">已注册</span>
-    <% else %>
-      <span class="tag is-warning is-light">未在分组文件中注册</span>
-    <% end %>
-    <% if component[:bundle].present? %>
-      <span class="tag is-info is-light">额外入口：<%= component[:bundle] %></span>
-    <% end %>
-  </div>
-
-  <p><%= component[:summary] %></p>
+  <%= link_to "https://github.com/one-work/rails_ui/blob/main/#{@stimulus[:path]}", target: '_blank', class: 'tags has-addons mb-3' do %>
+    <div class="tag is-primary"><%= svg_tag 'github', kind: 'brands' %></div>
+    <span class="tag">查看源码</span>
+  <% end %>
 
   <h2 class="title is-5 mt-5">属性参考</h2>
   <table class="table is-bordered is-striped is-narrow is-fullwidth">
