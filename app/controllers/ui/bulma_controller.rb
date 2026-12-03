@@ -1,7 +1,3 @@
-# frozen_string_literal: true
-
-# Bulma 组件 bulma 组件文档与示例。
-# 页面数据来自 Ui::ComponentCatalog，示例视图位于 app/views/ui/bulma。
 module Ui
   class BulmaController < BaseController
     # auto-active：给链接做当前页高亮：连接时比较 element.pathname 与 location.pathname，相同则加 .is-active
