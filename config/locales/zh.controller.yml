@@ -38,3 +38,27 @@ zh:
         title: 滚动入场动画
       fetch-auto:
         title: 自动访问
+      fixed-width:
+        title: 固定当前宽度
+      frame-reload:
+        title: 重载当前帧
+      geo:
+        title: 浏览器定位
+      gif:
+        title: 逐帧动画
+      history-back:
+        title: 返回上一页
+      history:
+        title: 历史栈导航
+      hover:
+        title: 悬停卡片
+      mask:
+        title: 分享遮罩
+      notice:
+        title: 自动消失通知
+      page:
+        title: 无限滚动分页
+      player:
+        title: 媒体播放器
+      preview:
+        title: 图片预览弹窗
