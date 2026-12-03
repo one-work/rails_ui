@@ -33,10 +33,18 @@
         <th>Targets</th>
         <td data-stimulus-meta-target="targets"></td>
       </tr>
-      <tr><th>Values</th><td><%= component[:values].presence&.join(', ') || '—' %></td></tr>
-      <tr><th>Classes</th><td><%= component[:classes].presence&.join(', ') || '—' %></td></tr>
-      <tr><th>Outlets</th><td><%= component[:outlets].presence&.join(', ') || '—' %></td></tr>
-      <tr><th>Actions / 方法</th><td><%= component[:actions].presence&.join(', ') || '—' %></td></tr>
+      <tr>
+        <th>Values</th>
+        <td data-stimulus-meta-target="values"></td>
+      </tr>
+      <tr>
+        <th>Outlets</th>
+        <td data-stimulus-meta-target="outlets"></td>
+      </tr>
+      <tr>
+        <th>Actions / 方法</th>
+        <td data-stimulus-meta-target="actions"></td>
+      </tr>
     </tbody>
   </table>
   <p class="is-size-7">Targets / Values / Classes / Outlets / 方法名直接解析自 <%= component[:source] %>；
