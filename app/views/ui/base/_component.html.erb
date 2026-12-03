@@ -24,9 +24,15 @@
 
   <h2 class="title is-5 mt-5">属性参考</h2>
   <table class="table is-bordered is-striped is-narrow is-fullwidth">
-    <tbody>
-      <tr><th class="width-max-content">注册名</th><td><code>data-controller="<%= component[:identifier] %>"</code></td></tr>
-      <tr><th>Targets</th><td><%= component[:targets].presence&.join(', ') || '—' %></td></tr>
+    <tbody data-controller="stimulus-meta" data-stimulus-meta-ident-value="<%= component[:identifier] %>">
+      <tr>
+        <th class="width-max-content">注册名</th>
+        <td><code>data-controller="<%= component[:identifier] %>"</code></td>
+      </tr>
+      <tr>
+        <th>Targets</th>
+        <td data-stimulus-meta-target="targets"></td>
+      </tr>
       <tr><th>Values</th><td><%= component[:values].presence&.join(', ') || '—' %></td></tr>
       <tr><th>Classes</th><td><%= component[:classes].presence&.join(', ') || '—' %></td></tr>
       <tr><th>Outlets</th><td><%= component[:outlets].presence&.join(', ') || '—' %></td></tr>

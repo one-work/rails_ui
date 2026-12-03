@@ -54,6 +54,7 @@ Rails.app.routes.draw do
       get :slide
       get :slide_y
       get :sticky_bottom
+      get :stimulus_meta
       get :swipe
       get :switch
       get :tabs

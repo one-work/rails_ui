@@ -128,6 +128,9 @@ application.register('slide-y', SlideYController)
 import StickyBottomController from './com/sticky-bottom'
 application.register('sticky-bottom', StickyBottomController)
 
+import StimulusMetaController from './com/stimulus-meta'
+application.register('stimulus-meta', StimulusMetaController)
+
 import SwipeController from './com/swipe'
 application.register('swipe', SwipeController)
 
