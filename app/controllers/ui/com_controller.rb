@@ -1,11 +1,10 @@
-# frozen_string_literal: true
-
-# 通用组件 com 组件文档与示例。
-# 页面数据来自 Ui::ComponentCatalog，示例视图位于 app/views/ui/com。
 module Ui
   class ComController < BaseController
     # admin-actions：后台快捷操作：读取 data-value 里的 id → 快捷方式 id 映射，用 <template> 克隆出表单，替换页面上对应的占位元素
-    def admin_actions; end
+
+
+    def admin_actions
+    end
     # alert：最简单的组件：读取 content value，调用原生 alert 弹出提示
     def alert; end
     # animate-scroll：内容超出容器时做纵向滚动跑马灯；鼠标移入暂停并保留当前位置，移出后播放一次回到顶部

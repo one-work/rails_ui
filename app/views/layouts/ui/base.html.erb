@@ -1,12 +1,18 @@
 <%= render layout: 'layouts/application_head' do %>
-  <div class="container">
-    <main class="columns">
-      <div class="column is-narrow p-0 has-page">
-        <%= render 'nav' %>
+  <%= render 'nav_bar' %>
+  <turbo-frame id="main" refresh="morph" data-turbo-action="advance">
+    <main class="container">
+      <div class="my-3 ml-3">
+        <%= render 'breadcrumb' %>
       </div>
-      <div class="column">
-        <%= yield %>
-      </div>
+      <main class="columns">
+        <div class="column is-narrow p-0 has-page">
+          <%= render 'nav' %>
+        </div>
+        <div class="column">
+          <%= yield %>
+        </div>
+      </main>
     </main>
-  </div>
+  </turbo-frame>
 <% end %>
