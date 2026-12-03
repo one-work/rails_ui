@@ -11,7 +11,7 @@ module RailsUi
         items = dir.children.map { |i| i.basename.without_extname.to_s.underscore }
         items.delete('readme')
         items.delete('base')
-        hash.merge! dir.basename.to_s => items
+        hash.merge! dir.basename.to_s => items.sort
       end
     end
 

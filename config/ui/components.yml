@@ -1,18 +1,3 @@
-# rails_ui Stimulus 组件文档数据
-#
-# 文档站的唯一数据源，改完保存、刷新页面即可生效（加载器按文件 mtime 缓存）。
-# snippet / usage_code / note 直接写原始 HTML 与 ERB，加载器负责 HTML 转义后展示。
-#
-# 省略字段由 Ui::ComponentCatalog 补默认值：
-#   action                 = identifier 的连字符转下划线（dispatch 例外，见其覆盖项）
-#   registered / live      = true
-#   bundle / note / usage / usage_code = 空字符串
-#   targets / values / classes / actions / outlets / css* = 空数组
-#
-# targets 等 API 字段与 css 标签是整理时的源码快照；
-# 改动 app/javascripts/stimulus 或 app/stylesheets 后，请同步这里的对应字段。
-# 组件页面：app/views/ui/<group>/<action>.html.erb；离线文档：docs/STIMULUS.md
-
 groups:
   com:
     label: '通用组件 com'
@@ -49,7 +34,6 @@ groups:
     intro: '源码存在于 stimulus 目录，但没有在分组注册文件里注册；文档保留说明，示例需要先注册才能生效。'
 
 components:
-  # ── 通用组件 com（56 个组件） ──────────────────────────────
   com:
     - identifier: admin-actions
       title: '后台快捷操作'
