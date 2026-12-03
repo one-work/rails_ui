@@ -62,10 +62,6 @@
       <% if c[:css].size > 14 %><span class="tag is-light">+<%= c[:css].size - 14 %></span><% end %>
     </div>
     <p class="is-size-7">蓝色为 rails_ui 二开 / 新增的组件类（<code>as-*</code>、<code>has-*</code>、<code>expand/</code> 等），灰色为 Bulma 原生类；两者都来自 <code>app/stylesheets</code>。</p>
-    <% if c[:css_missing].any? %>
-      <p class="is-size-7 has-text-danger">红色类来自 stylesheets 源码，但当前未被 <code>_index.scss</code>
-        <code>@forward</code>，因此未编译进 <code>application.css</code>；本示例中的呈现可能退化为纯 HTML。</p>
-    <% end %>
   <% else %>
     <p>本示例只使用 Bulma 原生类与 data 属性（该 controller 没有同名 CSS 类）。</p>
   <% end %>

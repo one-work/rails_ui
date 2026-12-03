@@ -824,7 +824,6 @@ components:
       actions: ['connect', 'move', 'end', 'going', 'rollback', 'slidingToTop', 'slidingToBottom', 'resetIndex', 'beenCurrent', 'toCurrent', 'closeToTop', 'closeToBottom', 'awayFromBottom', 'awayFromTop', 'clearStyle']
       css: ['.slide-y']
       css_custom: ['.slide-y']
-      css_missing: ['.slide-y']
 
     - identifier: sticky-bottom
       title: '吸底工具栏'
@@ -1853,7 +1852,6 @@ components:
       actions: ['appear']
       css: ['.is-skeleton', '.box', '.image']
       css_custom: ['.is-skeleton']
-      css_missing: ['.is-skeleton']
 
   # ── 图表组件 antv（5 个组件） ──────────────────────────────
   antv:
