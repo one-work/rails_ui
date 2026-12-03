@@ -1,19 +1,28 @@
-<div  class="menu p-3">
-  <p class="menu-label">rails_ui 文档</p>
+<div  class="menu as-wrap flex-grow-1">
+  <div class="menu-brand">
+    <%= link_to({ controller: 'ui/home' }, class: 'menu-item', data: { controller: 'auto-active' }) do %>
+      <span>组件总览</span>
+    <% end %>
+  </div>
   <ul class="menu-list">
-    <li><%= link_to '组件总览', ui_root_path, class: 'menu-item', data: { controller: 'auto-active' } %></li>
+  <% RailsUi::StimulusHelper.entries.each do |group, items| %>
+    <li class="menu-item p-0">
+      <div data-controller="menu-popup" class="dropdown pop-right"></div>
+      <div class="dropdown-trigger"><%= group %></div>
+      <div data-menu-popup-target="aim" class="dropdown-menu">
+        <div class="dropdown-content">
+          <div class="section" style="width: 50vw">
+            <div class="fixed-grid has-6-cols">
+              <div class="grid">
+                <% items.each do |item| %>
+                  <li><%= link_to item, class: 'menu-item', data: { controller: 'auto-active' } %></li>
+                <% end %>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </li>
+  <% end %>
   </ul>
-<% Ui::ComponentCatalog.groups.each do |group, items| %>
-  <details class="details" <%= 'open' if controller_name == group.to_s %>>
-    <summary class="menu-label"><%= Ui::ComponentCatalog.group_labels[group] %> · <%= items.size %></summary>
-    <ul class="menu-list">
-      <% items.each do |item| %>
-        <li>
-          <%= link_to item[:title], send("ui_#{group}_#{item[:action]}_path"),
-                      class: 'menu-item', data: { controller: 'auto-active' } %>
-        </li>
-      <% end %>
-    </ul>
-  </details>
-<% end %>
 </div>
