@@ -17,9 +17,10 @@ export default class extends Controller {
   }
 
   aimTargetConnected(target) {
+    const rect = this.element.getBoundingClientRect()
     const ro = new ResizeObserver(([entry]) => {
       const box = entry.borderBoxSize[0]
-      target.style.left = `${box.inlineSize}px`
+      target.style.left = `${rect.left + box.inlineSize}px`
 
       ro.unobserve(entry.target)
     })
