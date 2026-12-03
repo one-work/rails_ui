@@ -6,7 +6,7 @@
   </ul>
 <% Ui::ComponentCatalog.groups.each do |group, items| %>
   <details class="details" <%= 'open' if controller_name == group.to_s %>>
-    <summary class="menu-label"><%= Ui::ComponentCatalog::GROUP_LABELS[group] %> · <%= items.size %></summary>
+    <summary class="menu-label"><%= Ui::ComponentCatalog.group_labels[group] %> · <%= items.size %></summary>
     <ul class="menu-list">
       <% items.each do |item| %>
         <li>

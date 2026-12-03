@@ -20,7 +20,7 @@
     <div class="column">
       <div class="box as-boxed">
         <p class="title is-6">② 属性参考</p>
-        <p>Targets / Values / Classes / Outlets / 方法名由控制器源码解析，不依赖手写清单，改源码后可同步核对。</p>
+        <p>Targets / Values / Classes / Outlets / 方法名整理在 <code>config/ui/components.yml</code>，改 JS 后同步该文件即可。</p>
       </div>
     </div>
     <div class="column">
@@ -43,6 +43,8 @@
       <li><strong>未编译的孤儿样式：</strong><code>.slide-y</code>、<code>.is-skeleton</code>、<code>.events</code>、
           <code>.has-animate-color</code> 有源码但没有被 <code>_index.scss</code> 转发，文档页已用红色标签标出。</li>
       <li>依赖微信 / 企业微信 / 地图 / Action Cable / SSE 的组件，示例以 <code>&lt;template&gt;</code> 结构示意呈现，避免页面报错。</li>
+      <li><strong>数据源：</strong>全部组件文档维护在 <code>config/ui/components.yml</code>（YAML 块标量直接写 HTML/ERB），
+          保存后刷新页面即可生效，Ruby 侧只有一个薄加载器。</li>
     </ul>
   </div>
 
@@ -51,8 +53,8 @@
     <% Ui::ComponentCatalog.groups.each do |group, items| %>
       <div class="card has-fade-start">
         <div class="card-content">
-          <p class="title is-6"><%= link_to Ui::ComponentCatalog::GROUP_LABELS[group], send("ui_#{group}_#{items.first[:action]}_path") %></p>
-          <p class="subtitle is-7"><%= Ui::ComponentCatalog::GROUP_INTRO[group] %></p>
+          <p class="title is-6"><%= link_to Ui::ComponentCatalog.group_labels[group], send("ui_#{group}_#{items.first[:action]}_path") %></p>
+          <p class="subtitle is-7"><%= Ui::ComponentCatalog.group_intro[group] %></p>
           <div class="tags">
             <% items.first(6).each do |item| %>
               <%= link_to item[:identifier], send("ui_#{group}_#{item[:action]}_path"), class: 'tag is-light' %>

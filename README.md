@@ -23,7 +23,7 @@
 所有 stimulus 组件都有对应的文档与示例页（共 125 个：122 个已注册组件 + 3 个未注册的历史组件）。
 
 * 入口：`/ui`，左侧目录按 `app/javascripts/stimulus` 的分组展开；
-* 文档数据：`app/controllers/ui/component_catalog.rb`，其中 Targets / Values / Classes / Outlets / 方法名解析自控制器源码；
+* 文档数据：`config/ui/components.yml`（唯一数据源）。YAML 块标量里直接写原始 HTML / ERB，空字段省略；`app/controllers/ui/component_catalog.rb` 只是按文件 mtime 缓存的薄加载器，改完 yml 保存、刷新页面即可生效；
 * 控制器：`app/controllers/ui/<分组>_controller.rb`，每个组件一个 action；
 * 示例视图：`app/views/ui/<分组>/<action>.html.erb`，页面内含最小用法、实时示例（或结构示意）、复用的样式类、work 项目内的真实用法与备注；视图用 `<%= render layout: 'ui/base/component', locals: { component: @component } do %>` 包裹，示例 HTML 直接写在块内，由版式中的 `<%= yield %>` 注入，无需先 `capture` 成变量；
 * 离线文档：`docs/STIMULUS.md`；
@@ -37,5 +37,10 @@
 * 注册名不是 CSS 类名（例如 `menu-popup` 对应 `.dropdown.pop-right`），示例一律写 `data-controller` 并搭配 stylesheets 的类；
 * action 名不能与 ActionController 内部方法冲突，因此 `dispatch` 组件的示例路径是 `/ui/com/dispatch_event`。
 
-新增组件时：在 `app/javascripts/stimulus/<分组>.js` 注册 → 补充 `Ui::ComponentCatalog::CATALOG` → 加 controller action、路由与示例视图 → 更新 `docs/STIMULUS.md`。
+维护说明：
+
+* 改文案 / 示例片段 / 备注：直接改 `config/ui/components.yml`，保存后刷新页面生效，无需重启；
+* 省略字段的默认值、HTML 转义、`prev` / `next` 导航由 `Ui::ComponentCatalog` 补齐；`action` 默认是 identifier 的连字符转下划线，`dispatch` 在 yml 里显式写了覆盖值以避开框架方法名；
+* `targets` / `values` / `actions` 等 API 字段与 `css*` 标签是整理时的源码快照，改动 `app/javascripts/stimulus` 或 `app/stylesheets` 后请同步 yml；
+* 新增组件：在 `app/javascripts/stimulus/<分组>.js` 注册 → 在 `config/ui/components.yml` 的对应分组加一条 → 加 controller action、路由与示例视图 → 更新 `docs/STIMULUS.md`。
 
