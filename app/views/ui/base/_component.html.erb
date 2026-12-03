@@ -73,18 +73,4 @@
     <h2 class="title is-5 mt-5">备注</h2>
     <div class="notification is-warning is-light"><%= raw component[:note] %></div>
   <% end %>
-
-  <hr class="divider">
-  <div class="level is-mobile">
-    <div class="level-left">
-      <% if component[:prev] %>
-        <%= link_to "← #{component[:prev][2]}", send("ui_#{component[:prev][0]}_#{component[:prev][1]}_path"), class: 'button is-small is-text' %>
-      <% end %>
-    </div>
-    <div class="level-right">
-      <% if component[:next] %>
-        <%= link_to "#{component[:next][2]} →", send("ui_#{component[:next][0]}_#{component[:next][1]}_path"), class: 'button is-small is-text' %>
-      <% end %>
-    </div>
-  </div>
 </div>
