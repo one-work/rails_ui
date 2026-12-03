@@ -1,14 +1,11 @@
 <%# 组件文档页框架：作为 partial layout 使用，示例内容由 yield 注入；复用 app/stylesheets 的 .content / .table / .tags / .box / .highlighter-rouge %>
 <% c = component %>
 <div class="content">
-  <nav class="breadcrumb is-small" aria-label="breadcrumbs">
-    <ul>
-      <li><%= link_to '组件总览', ui_root_path %></li>
-      <li><a><%= Ui::ComponentCatalog.group_labels[c[:group]] %></a></li>
-      <li class="is-active"><a><%= c[:identifier] %></a></li>
-    </ul>
-  </nav>
-
+  <ul class="breadcrumb is-small">
+    <li><%= link_to '组件总览', ui_root_path %></li>
+    <li><a><%= Ui::ComponentCatalog.group_labels[c[:group]] %></a></li>
+    <li class="is-active"><a><%= c[:identifier] %></a></li>
+  </ul>
   <h1 class="title is-4 mb-2"><%= c[:identifier] %></h1>
   <p class="subtitle is-6"><%= c[:title] %></p>
 
