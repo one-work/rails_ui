@@ -20,3 +20,21 @@ zh:
         title: 多选标签
       clipboard:
         title: 一键复制
+      common:
+        title: 通用请求
+      computed-style:
+        title: 计算弹出层偏移
+      count-down:
+        title: 倒计时按钮
+      custom:
+        title: 组件配置表单
+      details:
+        title: 手风琴折叠
+      dispatch_event:
+        title: 事件转发
+      draw-line:
+        title: 画线
+      enter-section:
+        title: 滚动入场动画
+      fetch-auto:
+        title: 自动访问
