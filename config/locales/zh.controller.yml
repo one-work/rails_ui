@@ -4,3 +4,19 @@ zh:
     com:
       admin_actions:
         title: 后台快捷操作
+      animate-scroll:
+        title: 滚动跑马灯
+      app:
+        title: 全局容器
+      appear-hidden:
+        title: 离开页面埋点
+      appear-visible:
+        title: 回到前台刷新
+      audio-player:
+        title: 音频播放基类
+      cable:
+        title: 重连长连接
+      choice:
+        title: 多选标签
+      clipboard:
+        title: 一键复制
