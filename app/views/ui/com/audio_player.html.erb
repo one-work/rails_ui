@@ -1,4 +1,3 @@
-<%# com / audio-player —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
 <%= render layout: 'ui/base/component', locals: { component: @component } do %>
   <div class="notification is-warning is-light">
     <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
@@ -6,9 +5,9 @@
     在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
   </div>
   <template>
-<div data-controller="audio-player" data-audio-player-url-value="/audio/demo.mp3" class="box">
-  <button data-action="click->audio-player#play" class="button is-small is-primary">解码并播放音频</button>
-  <p class="is-size-7 mt-2">需要真实可访问的音频地址；此处只展示挂载结构。</p>
-</div>
+  <div data-controller="audio-player" data-audio-player-url-value="/audio/demo.mp3" class="box">
+    <button data-action="click->audio-player#play" class="button is-small is-primary">解码并播放音频</button>
+    <p class="is-size-7 mt-2">需要真实可访问的音频地址；此处只展示挂载结构。</p>
+  </div>
   </template>
 <% end %>

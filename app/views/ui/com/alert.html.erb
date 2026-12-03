@@ -1,6 +1,10 @@
-<%# com / alert —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
 <%= render layout: 'ui/base/component', locals: { component: @component } do %>
-<button data-controller="alert" data-alert-content-value="这是 rails_ui 的 alert 组件" data-action="click->alert#alert" class="button is-primary is-light">
+<button
+  data-controller="alert"
+  data-alert-content-value="这是 rails_ui 的 alert 组件"
+  data-action="click->alert#alert"
+  class="button is-primary is-light"
+>
   弹出提示
 </button>
 <% end %>
