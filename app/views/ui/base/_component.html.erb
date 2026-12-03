@@ -1,10 +1,8 @@
-<nav class="breadcrumb is-small" aria-label="breadcrumbs">
-  <ul>
-    <li><%= link_to '组件总览', { controller: 'ui/home' } %></li>
-    <li><a><%= Ui::ComponentCatalog.group_labels[component[:group]] %></a></li>
-    <li class="is-active"><a><%= component[:identifier] %></a></li>
-  </ul>
-</nav>
+<ul class="breadcrumb is-small">
+  <li><%= link_to '组件总览', { controller: 'ui/home' } %></li>
+  <li><a><%= Ui::ComponentCatalog.group_labels[component[:group]] %></a></li>
+  <li class="is-active"><a><%= component[:identifier] %></a></li>
+</ul>
 
 <div class="content">
   <h1 class="title is-4 mb-2"><%= component[:identifier] %></h1>
