@@ -1,4 +1,4 @@
-import BulmaDropdownController from './bulma/dropdown'
+import BulmaDropdownController from './bulma/bulma-dropdown'
 application.register('bulma-dropdown', BulmaDropdownController)
 
 import AutoActiveController from './bulma/auto-active'

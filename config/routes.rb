@@ -25,7 +25,7 @@ Rails.app.routes.draw do
       get :count_down
       get :custom
       get :details
-      get :dispatch_event
+      get 'dispatch' => :dispatch_event
       get :draw_line
       get :enter_section
       get :fetch_auto

@@ -8,7 +8,10 @@ module RailsUi
 
     def entries
       dirs.each_with_object({}) do |dir, hash|
-        hash.merge! dir.basename.to_s => dir.children.map { |i| i.basename.without_extname.to_s }
+        items = dir.children.map { |i| i.basename.without_extname.to_s.underscore }
+        items.delete('readme')
+        items.delete('base')
+        hash.merge! dir.basename.to_s => items
       end
     end
 

@@ -1,5 +1,5 @@
-import FrameAppendController from './frame-append'
+import FrameAppendController from './turbo/frame-append'
 application.register('frame-append', FrameAppendController)
 
-import FrameUpdateController from './frame-update'
+import FrameUpdateController from './turbo/frame-update'
 application.register('frame-update', FrameUpdateController)
