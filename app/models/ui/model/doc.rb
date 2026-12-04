@@ -25,7 +25,7 @@ module Ui
       def sync(now = Time.current)
         RailsUi::StimulusHelper.entries.each do |controller_name, action_names|
           action_names.each do |action_name|
-            subject = self.find_or_initialize_by(controller_name: controller_name, action_name: action_name)
+            subject = self.find_or_initialize_by(controller_name: controller_name, action_name: action_name[:name])
             subject.synced_at = now
             subject.save
           end
