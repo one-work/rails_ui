@@ -1,6 +1,5 @@
 <div class="content">
-  <h1 class="title is-4 mb-2"><%= component[:identifier] %></h1>
-  <p class="subtitle is-6"><%= component[:title] %></p>
+  <h1 class="title is-4 mb-2"><%= t('.title') %></h1>
 
   <%= link_to "https://github.com/one-work/rails_ui/blob/main/#{@stimulus[:path]}", target: '_blank', class: 'tags has-addons mb-3' do %>
     <div class="tag is-primary"><%= svg_tag 'github', kind: 'brands' %></div>
@@ -28,44 +27,7 @@
       </tr>
     </tbody>
   </table>
-  <p class="is-size-7">Targets / Values / Classes / Outlets / 方法名直接解析自 <%= component[:source] %>；
-    <code>connect</code>、<code>disconnect</code>、<code>initialize</code> 为 Stimulus 生命周期钩子，
-    其余方法可通过 <code>data-action="事件-&gt;<%= component[:identifier] %>#方法"</code> 调用。</p>
-
-  <h2 class="title is-5 mt-5">最小用法</h2>
-  <div class="highlighter-rouge"><pre class="highlight"><code><%= raw component[:snippet] %></code></pre></div>
-
-  <h2 class="title is-5 mt-5"><%= component[:live] ? '实时示例' : '结构示例' %></h2>
-  <% unless component[:live] %>
-    <p class="is-size-7">该组件需要外部 JS 运行时或服务端接口，示例以结构示意方式呈现； 页面不会真正挂载该 controller，避免在无依赖环境下报错。</p>
-  <% end %>
   <div class="box as-demo">
     <%= yield %>
   </div>
-
-  <h2 class="title is-5 mt-5">复用的 stylesheets 组件</h2>
-  <% if component[:css].any? %>
-    <div class="tags">
-      <% component[:css].first(14).each do |name| %>
-        <span class="tag <%= 'is-info is-light' if component[:css_custom].include?(name) %> <%= 'is-danger is-light' if component[:css_missing].include?(name) %>"><code><%= name %></code></span>
-      <% end %>
-      <% if component[:css].size > 14 %><span class="tag is-light">+<%= component[:css].size - 14 %></span><% end %>
-    </div>
-    <p class="is-size-7">蓝色为 rails_ui 二开 / 新增的组件类（<code>as-*</code>、<code>has-*</code>、<code>expand/</code> 等），灰色为 Bulma 原生类；两者都来自 <code>app/stylesheets</code>。</p>
-  <% else %>
-    <p>本示例只使用 Bulma 原生类与 data 属性（该 controller 没有同名 CSS 类）。</p>
-  <% end %>
-
-  <% if component[:usage].present? || component[:usage_code].present? %>
-    <h2 class="title is-5 mt-5">work 项目中的真实用法</h2>
-    <% if component[:usage].present? %><p class="is-size-7"><code><%= component[:usage] %></code></p><% end %>
-    <% if component[:usage_code].present? %>
-      <div class="highlighter-rouge"><pre class="highlight"><code><%= raw component[:usage_code] %></code></pre></div>
-    <% end %>
-  <% end %>
-
-  <% if component[:note].present? %>
-    <h2 class="title is-5 mt-5">备注</h2>
-    <div class="notification is-warning is-light"><%= raw component[:note] %></div>
-  <% end %>
 </div>
