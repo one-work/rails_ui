@@ -4,7 +4,6 @@ module Ui
     include Com::Ext::Markdown
 
     included do
-      attribute :identifier, :string
       attribute :path, :string
       attribute :controller_name, :string
       attribute :action_name, :string
@@ -12,6 +11,10 @@ module Ui
       attribute :synced_at, :datetime
 
       before_validation :sync_doc
+    end
+
+    def identifier
+      action_name.split('_').join('-')
     end
 
     def sync_doc
