@@ -11,7 +11,12 @@ export default class extends Controller {
   connect() {
     const templateAction = document.getElementById(this.actionValue)
     const templateLink = document.getElementById(this.linkValue)
-    const td = this.tdTarget || document.createElement('td')
+    let td
+    if (this.hasTdTarget) {
+      td = this.tdTarget
+    } else {
+      td = document.createElement('td')
+    }
     const positions = this.dataValue.map(item => item.position)
 
     Array.from(new Set(positions)).forEach(position => {
