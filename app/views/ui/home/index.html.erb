@@ -4,9 +4,7 @@
   <p class="subtitle is-5">纯 CSS 组件 + Stimulus 行为层：每个组件都有独立的说明页与可运行示例。</p>
 
   <div class="tags">
-    <span class="tag is-primary is-light"><%= Ui::ComponentCatalog.all.size %> 个组件</span>
-    <span class="tag is-info is-light"><%= Ui::ComponentCatalog.groups.size %> 个分组</span>
-    <span class="tag is-light">复用 app/stylesheets</span>
+    <span class="tag is-primary is-light"><%= Ui::Doc.count %> 个组件</span>
   </div>
 
   <h2 class="title is-5 mt-5">这套文档怎么用</h2>
@@ -46,20 +44,6 @@
       <li><strong>数据源：</strong>全部组件文档维护在 <code>config/ui/components.yml</code>（YAML 块标量直接写 HTML/ERB），
           保存后刷新页面即可生效，Ruby 侧只有一个薄加载器。</li>
     </ul>
-  </div>
-
-  <h2 class="title is-5 mt-5">组件分组</h2>
-  <div class="cards is-3" data-controller="enter-section" data-enter-section-target="children">
-    <% Ui::ComponentCatalog.groups.each do |group, items| %>
-      <div class="card has-fade-start">
-        <div class="card-content">
-          <p class="subtitle is-7"><%= Ui::ComponentCatalog.group_intro[group] %></p>
-          <div class="tags">
-            <% if items.size > 6 %><span class="tag">+<%= items.size - 6 %></span><% end %>
-          </div>
-        </div>
-      </div>
-    <% end %>
   </div>
 
   <h2 class="title is-5 mt-5">也可以读离线文档</h2>

@@ -1,6 +1,9 @@
 zh:
   ui:
-    title: 空间管理
+    title: UI
+    home:
+      index:
+        title: UI 文档
     com:
       admin_actions:
         title: 后台快捷操作
