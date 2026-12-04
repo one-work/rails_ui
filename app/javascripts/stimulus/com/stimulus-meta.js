@@ -14,7 +14,7 @@ export default class extends Controller {
 
   valuesTargetConnected(target) {
     if (this.ident) {
-      target.innerText = this.ident.values
+      target.innerText = Object.keys(this.ident.values)
     }
   }
 
