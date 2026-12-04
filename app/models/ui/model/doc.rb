@@ -18,7 +18,7 @@ module Ui
     end
 
     def sync_doc
-      md_file = RailsUi::Engine.root.join('docs/stimulus', controller_name, "#{action_name}.md")
+      md_file = RailsUi::Engine.root.join('docs', controller_name, "#{action_name}.md")
       if md_file.exist?
         self.markdown = md_file.read
       end
