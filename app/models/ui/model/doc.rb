@@ -11,7 +11,7 @@ module Ui
       attribute :note, :string
       attribute :synced_at, :datetime
 
-      before_create :sync_doc
+      before_validation :sync_doc
     end
 
     def sync_doc
