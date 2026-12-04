@@ -1,4 +1,7 @@
 <%= render layout: 'ui/base/component' do %>
-<div data-controller="antv-line" style="height:240px"
-       data-antv-line-data-value='[{"title":"一月","value":980},{"title":"二月","value":1320},{"title":"三月","value":1150},{"title":"四月","value":1780}]'></div>
+  <div
+    data-controller="antv-line"
+    style="height:240px"
+    data-antv-line-data-value="<%= @data.to_json %>"
+  ></div>
 <% end %>
