@@ -1,4 +1,5 @@
 .bundle/
+.workbuddy/
 db/
 node_modules/
 log/*.log
