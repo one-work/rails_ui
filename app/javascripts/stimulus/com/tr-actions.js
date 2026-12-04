@@ -11,11 +11,13 @@ export default class extends Controller {
   connect() {
     const templateAction = document.getElementById(this.actionValue)
     const templateLink = document.getElementById(this.linkValue)
-    let td
+    let td, tdChildren
     if (this.hasTdTarget) {
       td = this.tdTarget
+      tdChildren = Array.from(td.children)
     } else {
       td = document.createElement('td')
+      tdChildren = []
     }
     const positions = this.dataValue.map(item => item.position)
 
@@ -77,6 +79,12 @@ export default class extends Controller {
           div.appendChild(a)
         }
       })
+
+      // 默认
+      tdChildren.filter(i => i.dataset.position == position).forEach(item => {
+        div.appendChild(item)
+      })
+
       td.appendChild(div)
     })
 
