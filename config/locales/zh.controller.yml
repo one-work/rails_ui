@@ -162,6 +162,8 @@ zh:
         title: 腾讯地图选点
       search_input:
         title: 即时搜索框
+      signature:
+        title: 手写签名
       single_input:
         title: 单行即时提交表单
       sse:
