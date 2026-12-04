@@ -5,6 +5,7 @@ module Ui
 
     included do
       attribute :identifier, :string
+      attribute :path, :string
       attribute :controller_name, :string
       attribute :action_name, :string
       attribute :note, :string
@@ -26,6 +27,7 @@ module Ui
         RailsUi::StimulusHelper.entries.each do |controller_name, action_names|
           action_names.each do |action_name|
             subject = self.find_or_initialize_by(controller_name: controller_name, action_name: action_name[:name])
+            subject.path = action_name[:path]
             subject.synced_at = now
             subject.save
           end

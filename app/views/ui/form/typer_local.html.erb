@@ -1,5 +1,5 @@
 <%# form / typer-local —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div data-controller="typer-local" class="panel is-border">
   <div class="panel-block"><input class="input" data-typer-local-target="input" placeholder="输入「研」或「设」试试"></div>
   <input type="hidden" data-typer-local-target="value" name="organ_id">

@@ -1,5 +1,5 @@
 <%# form / color-range —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div id="color_range_demo">
   <div class="box mb-3" style="background: var(--admin-menu, hsl(210, 70%, 45%)); color: white">主题色预览（--admin-menu）</div>
   <div data-controller="color-range" data-color-range-id-value="color_range_demo" class="color-input">

@@ -1,17 +1,17 @@
 <div class="content">
   <h1 class="title is-4 mb-2"><%= t('.title') %></h1>
 
-  <%= link_to "https://github.com/one-work/rails_ui/blob/main/#{@stimulus[:path]}", target: '_blank', class: 'tags has-addons mb-3' do %>
+  <%= link_to "https://github.com/one-work/rails_ui/blob/main/#{@doc.path}", target: '_blank', class: 'tags has-addons mb-3' do %>
     <div class="tag is-primary"><%= svg_tag 'github', kind: 'brands' %></div>
     <span class="tag">查看源码</span>
   <% end %>
 
   <h2 class="title is-5 mt-5">属性参考</h2>
   <table class="table is-bordered is-striped is-narrow is-fullwidth">
-    <tbody data-controller="stimulus-meta" data-stimulus-meta-ident-value="<%= component[:identifier] %>">
+    <tbody data-controller="stimulus-meta" data-stimulus-meta-ident-value="<%= @doc.action_name %>">
       <tr>
         <th class="width-max-content">注册名</th>
-        <td><code>data-controller="<%= component[:identifier] %>"</code></td>
+        <td><code>data-controller="<%= @doc.action_name %>"</code></td>
       </tr>
       <tr>
         <th>Targets</th>

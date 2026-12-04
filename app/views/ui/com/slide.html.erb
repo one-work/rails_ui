@@ -1,5 +1,5 @@
 <%# com / slide —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div data-controller="slide" class="slide box">
   <div class="slide-container" data-slide-target="container">
     <figure data-index="0" class="image is-active" data-action="touchmove->slide#move:passive touchend->slide#end:passive">

@@ -1,5 +1,5 @@
 <%# com / hover —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div data-controller="hover" data-action="mouseenter->hover#show mouseleave->hover#hide" class="box">
   <span class="tag is-info is-light">把鼠标移到这里</span>
   <div data-hover-target="card" class="notification is-light display-none mt-2">

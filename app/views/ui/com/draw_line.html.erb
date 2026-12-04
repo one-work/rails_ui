@@ -1,5 +1,5 @@
 <%# com / draw-line —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div data-controller="draw-line" data-action="click->draw-line#link" class="box">
   <span id="line_source" class="tag is-info">源模型</span>
   <span data-id="line_source" class="tag is-light">has_many</span>

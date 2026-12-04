@@ -1,5 +1,5 @@
 <%# form / equal —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div data-controller="equal" class="box">
   <label class="label is-size-7">起始价</label>
   <input class="input" value="100" data-action="input->equal#update">

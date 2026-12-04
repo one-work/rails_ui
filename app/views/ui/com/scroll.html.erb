@@ -1,5 +1,5 @@
 <%# com / scroll —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div id="doc_scroll_box" data-controller="scroll" data-action="click->scroll#preserve"
        class="box" style="height:90px;overflow:auto">
   <p>向下滚动后点一下这个区域，Turbo 下一次渲染会恢复滚动位置。</p>

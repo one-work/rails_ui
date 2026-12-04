@@ -25,7 +25,7 @@
 * 入口：`/ui`，左侧目录按 `app/javascripts/stimulus` 的分组展开；
 * 文档数据：`config/ui/components.yml`（唯一数据源）。YAML 块标量里直接写原始 HTML / ERB，空字段省略；`app/controllers/ui/component_catalog.rb` 只是按文件 mtime 缓存的薄加载器，改完 yml 保存、刷新页面即可生效；
 * 控制器：`app/controllers/ui/<分组>_controller.rb`，每个组件一个 action；
-* 示例视图：`app/views/ui/<分组>/<action>.html.erb`，页面内含最小用法、实时示例（或结构示意）、复用的样式类、work 项目内的真实用法与备注；视图用 `<%= render layout: 'ui/base/component', locals: { component: @component } do %>` 包裹，示例 HTML 直接写在块内，由版式中的 `<%= yield %>` 注入，无需先 `capture` 成变量；
+* 示例视图：`app/views/ui/<分组>/<action>.html.erb`，页面内含最小用法、实时示例（或结构示意）、复用的样式类、work 项目内的真实用法与备注；视图用 `<%= render layout: 'ui/base/component' do %>` 包裹，示例 HTML 直接写在块内，由版式中的 `<%= yield %>` 注入，无需先 `capture` 成变量；
 * 离线文档：`docs/STIMULUS.md`；
 * 公共版式：`app/views/ui/base/_component.html.erb`、`_nav.html.erb`。
 

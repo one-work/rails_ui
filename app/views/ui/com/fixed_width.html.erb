@@ -1,5 +1,5 @@
 <%# com / fixed-width —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div data-controller="fixed-width" class="box">
   渲染后 style.width 会被写成当前 getBoundingClientRect().width 的像素值。
 </div>

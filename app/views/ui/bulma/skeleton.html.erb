@@ -1,5 +1,5 @@
 <%# bulma / skeleton —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component', locals: { component: @component } do %>
+<%= render layout: 'ui/base/component' do %>
 <div class="is-skeleton box">
   <p>把鼠标移到下面的图片上（示例以 mouseenter 代替 load）：</p>
   <figure class="image is-64x64"><img data-controller="skeleton" data-action="mouseenter->skeleton#appear" src="/icon.png" alt="avatar"></figure>
