@@ -113,6 +113,8 @@ module Ui
     def visit; end
     # sortable：拖拽排序：用 SortableJS 初始化，handle value 指定拖拽把手（默认 .is-drawable）；拖动结束后把 old_index / new_index 以及相邻元素的 id 组成 JSON，PATCH 到子项 data-url 指定的地址
     def sortable; end
+
+    def signature; end
     # sort：sortable 的第二个注册名（同一个 SortableController）：项目里在嵌套列表上用 data-controller="sort"，与外层 sortable 分开挂载，避免父子列表共用一个排序实例
     def sort; end
   end
