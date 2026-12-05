@@ -67,6 +67,9 @@ application.register('geo', GeoController)
 import GifController from './com/gif'
 application.register('gif', GifController)
 
+import HighlightController from './com/highlight'
+application.register('highlight', HighlightController)
+
 import HistoryController from './com/history'
 application.register('history', HistoryController)
 

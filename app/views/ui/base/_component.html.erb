@@ -28,8 +28,10 @@
     </tbody>
   </table>
 
-  <%= yield %>
-
-  <%= @doc.html.html_safe %>
+  <div data-controller="highlight">
+    <script type="text/plain" data-highlight-target="example"><%= yield %></script>
+    <div data-highlight-target="preview"></div>
+    <pre class="mt-3"><code data-highlight-target="source" class="language-html"></code></pre>
+  </div>
 
 </div>
