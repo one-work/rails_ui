@@ -1,5 +1,5 @@
 module Ui
-  class Css::ElementsController < BaseController
+  class Css::ElementsController < Css::BaseController
 
     def box
     end

@@ -1,5 +1,5 @@
 module Ui
-  class Css::HomeController < BaseController
+  class Css::HomeController < Css::BaseController
 
     def index
     end
