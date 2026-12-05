@@ -1,5 +1,5 @@
 module Ui
-  class AntvController < BaseController
+  class Stimulus::AntvController < BaseController
     # antv-bar：柱状图：继承 antv/base，在 Chart 上设置 type: interval 后 render()
     def antv_bar
     end

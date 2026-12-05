@@ -3,7 +3,7 @@
 # 表单组件 form 组件文档与示例。
 # 页面数据来自 Ui::ComponentCatalog，示例视图位于 app/views/ui/form。
 module Ui
-  class FormController < BaseController
+  class Stimulus::FormController < BaseController
     # amap：高德地图选点：connect 时设置安全密钥并用 AMapLoader 加载 2.0 SDK，初始化地图、AutoComplete、PlaceSearch、Geocoder，选点后把 POINT(lng lat) 写进 input target、把逆地理编码结果写进 address targets
     def amap; end
     # assign：把当前输入框的值同步写入 goal value 指定的元素（一般是隐藏字段），常用于把「显示用输入框」映射到「提交用字段」

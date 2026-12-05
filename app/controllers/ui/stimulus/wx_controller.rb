@@ -3,7 +3,7 @@
 # 微信组件 wx 组件文档与示例。
 # 页面数据来自 Ui::ComponentCatalog，示例视图位于 app/views/ui/wx。
 module Ui
-  class WxController < BaseController
+  class Stimulus::WxController < BaseController
     # mini-program：微信小程序跳转：继承 ProgramController，getUrl() 把 data value 拼成查询串；connect 在小程序环境且 direct value 时直接跳转，link() 判断环境后调用 navTo()，支持 reLaunch（launch value）与隐藏 / 显示 show、hidden targets
     def mini_program; end
     # mp-message：小程序消息回传：连接时若处于小程序环境，用 wx.miniProgram.postMessage 把 data value 传回小程序（例如分享参数、下单结果）
