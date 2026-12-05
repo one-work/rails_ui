@@ -4,5 +4,8 @@ module Ui
     def box
     end
 
+    def button
+    end
+
   end
 end
