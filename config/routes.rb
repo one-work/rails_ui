@@ -10,6 +10,7 @@ Rails.app.routes.draw do
       draw :ui_js
     end
     namespace :css do
+      root 'home#index'
       draw :ui_css
     end
   end
