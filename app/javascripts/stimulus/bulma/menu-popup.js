@@ -17,10 +17,9 @@ export default class extends Controller {
   }
 
   aimTargetConnected(target) {
-    const rect = this.element.getBoundingClientRect()
     const ro = new ResizeObserver(([entry]) => {
       const box = entry.borderBoxSize[0]
-      target.style.left = `${rect.left + box.inlineSize}px`
+      target.style.left = `${this.rect.left + box.inlineSize}px`
 
       ro.unobserve(entry.target)
     })
@@ -30,8 +29,8 @@ export default class extends Controller {
   open() {
     this.element.classList.add('is-active')
     const dropdownMenu = this.element.lastElementChild
-    const menu = this.element.parentElement.parentElement.parentElement
-    const top = this.element.offsetTop - menu.scrollTop // 当前元素的上边距离页面顶部的距离
+    //const menu = this.element.parentElement.parentElement.parentElement
+    const top = this.rect.top // 当前元素的上边距离页面顶部的距离
     const height = dropdownMenu.firstElementChild.clientHeight // 当前弹出框的实际高度
 
     if (top + height > innerHeight) {
@@ -64,6 +63,10 @@ export default class extends Controller {
     this.element.closest('.menu-item').classList.add('is-active')
 
     this.element.classList.remove('is-active')
+  }
+
+  get rect() {
+    return this.element.getBoundingClientRect()
   }
 
 }
