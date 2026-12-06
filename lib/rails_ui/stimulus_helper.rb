@@ -20,7 +20,7 @@ module RailsUi
         end
         # items.except('readme')
         #items.delete('base')
-        hash.merge! dir.basename.to_s => items
+        hash.merge! dir.basename.to_s => items.sort_by { |i| i[:name] }
       end
     end
 
@@ -33,7 +33,7 @@ module RailsUi
           }
         end
 
-        hash.merge! dir.basename.to_s => items
+        hash.merge! dir.basename.to_s => items.sort_by { |i| i[:name] }
       end
     end
 
