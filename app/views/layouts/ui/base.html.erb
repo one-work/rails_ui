@@ -1,12 +1,12 @@
 <%= render layout: 'layouts/application_head' do %>
   <%= render 'nav_bar' %>
   <turbo-frame id="main" refresh="morph" data-turbo-action="advance">
-    <main class="container">
+    <main class="container height-stretch flex flex-direction-column">
       <div class="my-3 ml-3">
         <%= render 'breadcrumb' %>
       </div>
-      <main class="columns">
-        <div class="column is-narrow p-0 has-page">
+      <main class="columns flex-grow-1">
+        <div class="column is-narrow">
           <%= render 'nav' %>
         </div>
         <div class="column">

@@ -4,7 +4,7 @@ zh:
     home:
       index:
         title: UI 文档
-    stimulus:    
+    stimulus:
       com:
         admin_actions:
           title: 后台快捷操作
