@@ -1,15 +1,16 @@
-<h1 class="title is-1 text-primary">One Work UI</h1>
-<p class="subtitle is-5">专为服务端渲染组件化 HTML 优化的 CSS 和基于 Stimulus 的 Javascript 组件库！</p>
+<h1 class="title is-1 text-primary text-centered">One Work UI</h1>
+<h2 class="subtitle text-centered is-5">专为服务端渲染组件化 HTML 优化的 CSS 和基于 Stimulus 的 Javascript 组件库！</h2>
+
 <p>纯 CSS 组件 + Stimulus 行为层：每个组件都有独立的说明页与可运行示例。</p>
 
 <div class="fixed-grid has-2-cols mt-3">
   <div class="grid">
     <%= link_to({ controller: 'css/home' }, class: 'cell as-boxed has-column-centered py-3') do %>
-      <h2 class="title">纯 CSS 组件</h2>
+      <h3 class="title">纯 CSS 组件</h3>
       <span class="tag is-primary is-light"><%= Ui::Doc.count %> 个组件</span>
     <% end %>
     <%= link_to({ controller: 'stimulus/home' }, class: 'cell as-boxed has-column-centered py-3') do %>
-      <h2 class="title">Stimulus 组件</h2>
+      <h3 class="title">Stimulus 组件</h3>
     <% end %>
   </div>
 </div>
