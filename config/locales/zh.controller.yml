@@ -4,6 +4,309 @@ zh:
     home:
       index:
         title: UI 文档
+    css:
+      animation:
+        background:
+          title: 动态渐变背景
+        fade:
+          title: 淡入淡出动画
+        rotate:
+          title: 旋转动画
+        scroll:
+          title: 滚动动画
+        slide:
+          title: 滑入滑出动画
+        slideshow:
+          title: 逐条轮播文本
+        translate:
+          title: 平移动画预留
+        typer:
+          title: 打字机动画
+        view_transition:
+          title: 视图切换动画
+      base:
+        choices:
+          title: 选择容器
+        generic:
+          title: 全局基础变量
+        global:
+          title: 全局附加类
+        main:
+          title: 主体布局
+        minireset:
+          title: 样式重置
+        skeleton:
+          title: 骨架屏
+      components:
+        breadcrumb:
+          title: 面包屑
+        breadcrumb_ext:
+          title: 面包屑扩展
+        card:
+          title: 卡片
+        card_ext:
+          title: 卡片扩展
+        dropdown:
+          title: 下拉菜单
+        dropdown_ext:
+          title: 下拉菜单扩展
+        events:
+          title: 事件时间线
+        media:
+          title: 媒体对象
+        media_ext:
+          title: 媒体对象扩展
+        menu:
+          title: 菜单
+        menu_ext:
+          title: 侧边菜单扩展
+        message:
+          title: 消息
+        modal:
+          title: 弹窗
+        modal_ext:
+          title: 弹窗扩展
+        navbar:
+          title: 导航栏
+        navbar_ext:
+          title: 导航栏扩展
+        pagination:
+          title: 分页
+        panel:
+          title: 面板
+        panel_ext:
+          title: 面板扩展
+        tabs:
+          title: 标签页
+        tabs_ext:
+          title: 标签页扩展
+        timeline:
+          title: 时间线
+      elements:
+        block:
+          title: 块
+        box:
+          title: 盒子
+        button:
+          title: 按钮
+        button_ext:
+          title: 按钮扩展
+        content:
+          title: 正文
+        content_ext:
+          title: 正文扩展
+        delete:
+          title: 删除按钮
+        icon:
+          title: 图标
+        icon_ext:
+          title: 图标扩展
+        image:
+          title: 图片
+        image_ext:
+          title: 图片扩展
+        loader:
+          title: 加载指示器
+        notification:
+          title: 通知
+        progress:
+          title: 进度条
+        table:
+          title: 表格
+        table_ext:
+          title: 表格扩展
+        tag:
+          title: 标签
+        tag_ext:
+          title: 标签扩展
+        title:
+          title: 标题
+        title_ext:
+          title: 标题扩展
+      expand:
+        accordion:
+          title: 手风琴
+        bar:
+          title: 工具栏
+        bluetooth:
+          title: 设备列表
+        clipboard:
+          title: 一键复制
+        color_input:
+          title: 颜色选择器
+        counter:
+          title: 计数器文本
+        divider:
+          title: 分割线
+        line:
+          title: 连线
+        money:
+          title: 金额排版
+        number_keyboard:
+          title: 数字键盘
+        picture:
+          title: 图片预览容器
+        preview:
+          title: 详情预览
+        scroll:
+          title: 整屏滚动
+        search:
+          title: 搜索栏
+        slide:
+          title: 图片轮播
+        slide_y:
+          title: 纵向轮播
+        sortable:
+          title: 拖拽排序占位
+        tooltip:
+          title: 文字提示
+        turbo_frame:
+          title: 帧加载提示
+      form:
+        button_to:
+          title: 按钮式提交
+        checkbox_radio:
+          title: 复选框与单选框
+        checkbox_ext:
+          title: 复选框扩展
+        file:
+          title: 文件上传
+        file_ext:
+          title: 文件上传扩展
+        general:
+          title: 通用表单
+        input_textarea:
+          title: 输入框与文本域
+        radio_ext:
+          title: 单选框扩展
+        select:
+          title: 下拉选择
+        select_ext:
+          title: 下拉选择扩展
+        shared:
+          title: 表单控件基础
+        switch:
+          title: 开关
+        tools:
+          title: 表单工具
+        tools_ext:
+          title: 表单工具扩展
+      grid:
+        cells_ext:
+          title: 单元格扩展
+        columns:
+          title: 列布局
+        columns_ext:
+          title: 列布局扩展
+        grid:
+          title: 网格布局
+        grid_ext:
+          title: 网格布局扩展
+      helpers:
+        aspect_ratio:
+          title: 宽高比
+        background:
+          title: 背景色
+        border:
+          title: 圆角
+        border_ext:
+          title: 边框扩展
+        color:
+          title: 文字颜色
+        dot_ext:
+          title: 状态圆点
+        drawable_ext:
+          title: 画笔模式
+        flex:
+          title: Flex 辅助
+        flexbox:
+          title: Flexbox
+        float:
+          title: 浮动与清除
+        font_ext:
+          title: 字体宽度
+        gap:
+          title: 间距
+        height:
+          title: 高度
+        other:
+          title: 其他辅助类
+        overflow:
+          title: 溢出
+        popup_ext:
+          title: 弹层辅助
+        position:
+          title: 定位
+        position_ext:
+          title: 定位扩展
+        radius_ext:
+          title: 圆角扩展
+        remove:
+          title: 移除子元素
+        spacing:
+          title: 外边距
+        spacing_ext:
+          title: 间距扩展
+        typography:
+          title: 排版
+        typography_ext:
+          title: 排版扩展
+        utils_ext:
+          title: 实用工具类
+        visibility:
+          title: 可见性
+        width:
+          title: 宽度
+        zindex_ext:
+          title: 层级
+      layout:
+        container:
+          title: 容器
+        footer:
+          title: 页脚
+        hero:
+          title: Hero 区块
+        hero_ext:
+          title: Hero 扩展
+        level:
+          title: 水平布局
+        level_ext:
+          title: Level 扩展
+        section:
+          title: 区块
+      themes:
+        dark:
+          title: 暗色主题
+        light:
+          title: 亮色主题
+        setup:
+          title: 主题初始化
+      transition:
+        background:
+          title: 背景过渡
+        color:
+          title: 颜色过渡
+        translate:
+          title: 位移与淡入
+      utilities:
+        color:
+          title: 颜色工具函数
+        controls:
+          title: 控件变量
+        css_variables:
+          title: CSS 变量工具
+        derived_variables:
+          title: 派生变量
+        extends:
+          title: Sass 占位选择器
+        functions:
+          title: Sass 函数
+        initial_variables:
+          title: 初始变量
+        mixins:
+          title: Sass Mixins
+        variables:
+          title: 派生变量表
     stimulus:
       com:
         admin_actions:

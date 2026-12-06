@@ -26,7 +26,7 @@ module RailsUi
 
     def styles
       css.each_with_object({}) do |dir, hash|
-        items = dir.children.map do |i|
+        items = dir.children.reject { |i| i.basename.to_s.start_with?('_') }.map do |i|
           {
             path: i.relative_path_from(Engine.root).to_s,
             name: i.basename.without_extname.to_s.underscore
