@@ -4,262 +4,263 @@ zh:
     home:
       index:
         title: UI 文档
-    com:
-      admin_actions:
-        title: 后台快捷操作
-      animate_scroll:
-        title: 滚动跑马灯
-      app:
-        title: 全局容器
-      appear_hidden:
-        title: 离开页面埋点
-      appear_visible:
-        title: 回到前台刷新
-      audio_player:
-        title: 音频播放基类
-      cable:
-        title: 重连长连接
-      choice:
-        title: 多选标签
-      clipboard:
-        title: 一键复制
-      common:
-        title: 通用请求
-      computed_style:
-        title: 计算弹出层偏移
-      count_down:
-        title: 倒计时按钮
-      custom:
-        title: 组件配置表单
-      details:
-        title: 手风琴折叠
-      dispatch_event:
-        title: 事件转发
-      draw_line:
-        title: 画线
-      enter_section:
-        title: 滚动入场动画
-      fetch_auto:
-        title: 自动访问
-      fixed_width:
-        title: 固定当前宽度
-      frame_reload:
-        title: 重载当前帧
-      geo:
-        title: 浏览器定位
-      gif:
-        title: 逐帧动画
-      history_back:
-        title: 返回上一页
-      history:
-        title: 历史栈导航
-      hover:
-        title: 悬停卡片
-      mask:
-        title: 分享遮罩
-      notice:
-        title: 自动消失通知
-      page:
-        title: 无限滚动分页
-      player:
-        title: 媒体播放器
-      preview:
-        title: 图片预览弹窗
-      print:
-        title: 打印
-      qy_login:
-        title: 企业微信扫码登录
-      report:
-        title: 事件上报
-      scroll_next:
-        title: 滚动到下一屏
-      scroll:
-        title: 保留滚动位置
-      search:
-        title: 搜索栏初始化
-      seats:
-        title: 选座计价
-      show:
-        title: 悬停显示操作
-      showcase:
-        title: 商品橱窗
-      slide:
-        title: 横向轮播
-      slide_y:
-        title: 全屏纵向滑动
-      sticky_bottom:
-        title: 吸底工具栏
-      swipe:
-        title: 侧滑操作
-      switch:
-        title: 显隐切换
-      tabs:
-        title: 底部标签栏
-      time:
-        title: 时间本地化
-      time_count:
-        title: 时长 / 倒计时
-      tr_actions:
-        title: 表格行操作列
-      tree:
-        title: 树形表格折叠
-      tree_remote:
-        title: 远端树形表格
-      video:
-        title: 媒体自动播放
-      visit:
-        title: 声明式跳转
-      sortable:
-        title: 拖拽排序
-      sort:
-        title: 拖拽排序（别名）
-    form:
-      amap:
-        title: 高德地图选点
-      assign:
-        title: 字段赋值
-      button_to:
-        title: 提交前字段映射
-      check:
-        title: 批量勾选
-      coeff:
-        title: 单价数量联动
-      color_range:
-        title: 主题色拾取
-      datetime:
-        title: 日期多参数拆分
-      enter:
-        title: 启用 / 禁用输入
-      equal:
-        title: 取最大值 / 时间顺延
-      field:
-        title: 嵌套表单行
-      filter_input:
-        title: 筛选表单
-      former:
-        title: 跨表单提交
-      indeterminate:
-        title: 半选复选框
+    stimulus:    
+      com:
+        admin_actions:
+          title: 后台快捷操作
+        animate_scroll:
+          title: 滚动跑马灯
+        app:
+          title: 全局容器
+        appear_hidden:
+          title: 离开页面埋点
+        appear_visible:
+          title: 回到前台刷新
+        audio_player:
+          title: 音频播放基类
+        cable:
+          title: 重连长连接
+        choice:
+          title: 多选标签
+        clipboard:
+          title: 一键复制
+        common:
+          title: 通用请求
+        computed_style:
+          title: 计算弹出层偏移
+        count_down:
+          title: 倒计时按钮
+        custom:
+          title: 组件配置表单
+        details:
+          title: 手风琴折叠
+        dispatch_event:
+          title: 事件转发
+        draw_line:
+          title: 画线
+        enter_section:
+          title: 滚动入场动画
+        fetch_auto:
+          title: 自动访问
+        fixed_width:
+          title: 固定当前宽度
+        frame_reload:
+          title: 重载当前帧
+        geo:
+          title: 浏览器定位
+        gif:
+          title: 逐帧动画
+        history_back:
+          title: 返回上一页
+        history:
+          title: 历史栈导航
+        hover:
+          title: 悬停卡片
+        mask:
+          title: 分享遮罩
+        notice:
+          title: 自动消失通知
+        page:
+          title: 无限滚动分页
+        player:
+          title: 媒体播放器
+        preview:
+          title: 图片预览弹窗
+        print:
+          title: 打印
+        qy_login:
+          title: 企业微信扫码登录
+        report:
+          title: 事件上报
+        scroll_next:
+          title: 滚动到下一屏
+        scroll:
+          title: 保留滚动位置
+        search:
+          title: 搜索栏初始化
+        seats:
+          title: 选座计价
+        show:
+          title: 悬停显示操作
+        showcase:
+          title: 商品橱窗
+        slide:
+          title: 横向轮播
+        slide_y:
+          title: 全屏纵向滑动
+        sticky_bottom:
+          title: 吸底工具栏
+        swipe:
+          title: 侧滑操作
+        switch:
+          title: 显隐切换
+        tabs:
+          title: 底部标签栏
+        time:
+          title: 时间本地化
+        time_count:
+          title: 时长 / 倒计时
+        tr_actions:
+          title: 表格行操作列
+        tree:
+          title: 树形表格折叠
+        tree_remote:
+          title: 远端树形表格
+        video:
+          title: 媒体自动播放
+        visit:
+          title: 声明式跳转
+        sortable:
+          title: 拖拽排序
+        sort:
+          title: 拖拽排序（别名）
       form:
-        title: 表单校验提示
-      input:
-        title: 输入框动作集
-      input_clone:
-        title: 复制输入行
-      input_select:
-        title: 点选即提交
-      keyboard:
-        title: 自定义数字键盘
-      modify:
-        title: 数值步进器
-      picker:
-        title: 弹窗选值
-      picture:
-        title: 图片直传预览
-      picture_select:
-        title: 图库选图
-      qq_map:
-        title: 腾讯地图选点
-      search_input:
-        title: 即时搜索框
-      signature:
-        title: 手写签名
-      single_input:
-        title: 单行即时提交表单
-      sse:
-        title: SSE 流式接收
-      sse_form:
-        title: SSE 流式提交
-      sse_receive:
-        title: SSE 接收气泡
-      sse_send:
-        title: SSE 发送气泡
-      taxon:
-        title: 级联分类选择
-      time_range:
-        title: 时间段快捷选择
-      total:
-        title: 金额合计联动
-      typer:
-        title: 远端自动补全
-      typer_local:
-        title: 本地自动补全
-    bulma:
-      auto_active:
-        title: 当前链接高亮
-      bulma_dropdown:
-        title: 下拉菜单
-      menu:
-        title: 侧边菜单选中
-      menu_popup:
-        title: 侧栏弹出菜单
-      modal:
-        title: 弹窗
-      navbar:
-        title: 导航栏
-      popup:
-        title: 浮层菜单
-      skeleton:
-        title: 骨架屏结束
-    antv:
-      antv_bar:
-        title: 柱状图
-      antv_line:
-        title: 折线图
-      antv_pie:
-        title: 饼图
-      antv_line_multi:
-        title: 多序列折线图
-      antv_line_x:
-        title: 横向条形图
-    calendar:
-      calendar_month:
-        title: 全日历月视图
-    channels:
-      log_channel:
-        title: 实时日志频道
-      notice_channel:
-        title: 通知频道
-      session_channel:
-        title: 扫码登录二维码频道
-      session_init_channel:
-        title: 扫码登录初始化频道
-      session_login_channel:
-        title: 扫码登录完成频道
-      done:
-        title: 任务完成频道
-    turbo:
-      frame_append:
-        title: Frame 资源追加到 head
-      frame_update:
-        title: Frame 更新占位
-    wx:
-      mini_program:
-        title: 小程序跳转
-      mp_message:
-        title: 小程序消息回传
-      scan:
-        title: 微信扫一扫
-      wechat:
-        title: 微信 JSSDK 动作集
-      wx_menu:
-        title: 微信菜单控制
-      wx_share:
-        title: 微信分享信息
-      wxpay:
-        title: 微信支付
-    qy:
-      open_data:
-        title: 企业微信通讯录展示
-      share_moment:
-        title: 企业微信朋友圈分享
-    douyin:
-      douyin_program:
-        title: 抖音小程序跳转
-    extra:
-      appear:
-        title: 离开页面埋点（未注册）
-      marp:
-        title: Marp 幻灯片（未注册）
-      signature:
-        title: 手写签名（未注册）
+        amap:
+          title: 高德地图选点
+        assign:
+          title: 字段赋值
+        button_to:
+          title: 提交前字段映射
+        check:
+          title: 批量勾选
+        coeff:
+          title: 单价数量联动
+        color_range:
+          title: 主题色拾取
+        datetime:
+          title: 日期多参数拆分
+        enter:
+          title: 启用 / 禁用输入
+        equal:
+          title: 取最大值 / 时间顺延
+        field:
+          title: 嵌套表单行
+        filter_input:
+          title: 筛选表单
+        former:
+          title: 跨表单提交
+        indeterminate:
+          title: 半选复选框
+        form:
+          title: 表单校验提示
+        input:
+          title: 输入框动作集
+        input_clone:
+          title: 复制输入行
+        input_select:
+          title: 点选即提交
+        keyboard:
+          title: 自定义数字键盘
+        modify:
+          title: 数值步进器
+        picker:
+          title: 弹窗选值
+        picture:
+          title: 图片直传预览
+        picture_select:
+          title: 图库选图
+        qq_map:
+          title: 腾讯地图选点
+        search_input:
+          title: 即时搜索框
+        signature:
+          title: 手写签名
+        single_input:
+          title: 单行即时提交表单
+        sse:
+          title: SSE 流式接收
+        sse_form:
+          title: SSE 流式提交
+        sse_receive:
+          title: SSE 接收气泡
+        sse_send:
+          title: SSE 发送气泡
+        taxon:
+          title: 级联分类选择
+        time_range:
+          title: 时间段快捷选择
+        total:
+          title: 金额合计联动
+        typer:
+          title: 远端自动补全
+        typer_local:
+          title: 本地自动补全
+      bulma:
+        auto_active:
+          title: 当前链接高亮
+        bulma_dropdown:
+          title: 下拉菜单
+        menu:
+          title: 侧边菜单选中
+        menu_popup:
+          title: 侧栏弹出菜单
+        modal:
+          title: 弹窗
+        navbar:
+          title: 导航栏
+        popup:
+          title: 浮层菜单
+        skeleton:
+          title: 骨架屏结束
+      antv:
+        antv_bar:
+          title: 柱状图
+        antv_line:
+          title: 折线图
+        antv_pie:
+          title: 饼图
+        antv_line_multi:
+          title: 多序列折线图
+        antv_line_x:
+          title: 横向条形图
+      calendar:
+        calendar_month:
+          title: 全日历月视图
+      channels:
+        log_channel:
+          title: 实时日志频道
+        notice_channel:
+          title: 通知频道
+        session_channel:
+          title: 扫码登录二维码频道
+        session_init_channel:
+          title: 扫码登录初始化频道
+        session_login_channel:
+          title: 扫码登录完成频道
+        done:
+          title: 任务完成频道
+      turbo:
+        frame_append:
+          title: Frame 资源追加到 head
+        frame_update:
+          title: Frame 更新占位
+      wx:
+        mini_program:
+          title: 小程序跳转
+        mp_message:
+          title: 小程序消息回传
+        scan:
+          title: 微信扫一扫
+        wechat:
+          title: 微信 JSSDK 动作集
+        wx_menu:
+          title: 微信菜单控制
+        wx_share:
+          title: 微信分享信息
+        wxpay:
+          title: 微信支付
+      qy:
+        open_data:
+          title: 企业微信通讯录展示
+        share_moment:
+          title: 企业微信朋友圈分享
+      douyin:
+        douyin_program:
+          title: 抖音小程序跳转
+      extra:
+        appear:
+          title: 离开页面埋点（未注册）
+        marp:
+          title: Marp 幻灯片（未注册）
+        signature:
+          title: 手写签名（未注册）
