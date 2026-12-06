@@ -1,16 +1,13 @@
-<%# form / amap —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
 <%= render layout: 'ui/base/component' do %>
-  <div class="notification is-warning is-light">
-    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
-    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
-    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
-  </div>
-  <template>
-<div data-controller="amap" data-amap-key-value="KEY" data-amap-code-value="SECURITY_CODE" class="box">
-  <div data-amap-target="container" class="box" style="height:200px">地图容器</div>
+<div
+  data-controller="amap"
+  data-amap-key-value="KEY"
+  data-amap-code-value="SECURITY_CODE"
+  class="box"
+>
+  <div data-amap-target="container" class="box" style="height: 200px">地图容器</div>
   <input data-amap-target="input" class="input mt-2" name="geo" placeholder="POINT(lng lat)">
   <input data-amap-target="address" class="input mt-2" name="address" placeholder="详细地址">
   <input id="tipinput" class="input mt-2" placeholder="地点搜索">
 </div>
-  </template>
 <% end %>
