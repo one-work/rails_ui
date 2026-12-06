@@ -6,6 +6,8 @@
     <span class="tag">查看源码</span>
   <% end %>
 
+  <%= @doc.html.html_safe %>
+
   <h2 class="title is-5 mt-5">属性参考</h2>
   <table class="table as-boxed is-striped is-fullwidth">
     <tbody data-controller="stimulus-meta" data-stimulus-meta-ident-value="<%= @doc.identifier %>">
