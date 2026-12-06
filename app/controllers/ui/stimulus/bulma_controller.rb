@@ -1,5 +1,5 @@
 module Ui
-  class Stimulus::BulmaController < BaseController
+  class Stimulus::BulmaController < Stimulus::BaseController
     # auto-active：给链接做当前页高亮：连接时比较 element.pathname 与 location.pathname，相同则加 .is-active
     def auto_active; end
     # bulma-dropdown：最薄的一层：appear() 给 .dropdown 切换 .is-active，由 data-action 触发

@@ -1,5 +1,5 @@
 module Ui
-  class Stimulus::ComController < BaseController
+  class Stimulus::ComController < Stimulus::BaseController
     # admin-actions：后台快捷操作：读取 data-value 里的 id → 快捷方式 id 映射，用 <template> 克隆出表单，替换页面上对应的占位元素
 
 

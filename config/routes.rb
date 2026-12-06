@@ -7,6 +7,7 @@ Rails.app.routes.draw do
       get :swipe
     end
     namespace :stimulus do
+      root 'home#index'
       draw :ui_js
     end
     namespace :css do
