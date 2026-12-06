@@ -3,7 +3,7 @@
 # Action Cable 组件 channels 组件文档与示例。
 # 页面数据来自 Ui::ComponentCatalog，示例视图位于 app/views/ui/channels。
 module Ui
-  class Stimulus::ChannelsController < BaseController
+  class Stimulus::ChannelsController < Stimulus::BaseController
     # log-channel：订阅 Com::LogChannel（room=room），收到消息时往挂载元素追加一个 <p> 并滚动到底部，用于实时日志输出
     def log_channel; end
     # notice-channel：订阅 Notice::ReceiverChannel，收到消息时用 Turbo.renderStreamMessage 渲染 turbo-stream，并给 #notice_show 加 .color-danger 提示有新通知

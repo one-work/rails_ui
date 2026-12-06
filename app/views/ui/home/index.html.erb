@@ -1,51 +1,57 @@
-<%# rails_ui Stimulus 组件文档站首页 %>
-<div class="content">
-  <h1 class="title is-3">rails_ui · Stimulus 组件文档</h1>
-  <p class="subtitle is-5">纯 CSS 组件 + Stimulus 行为层：每个组件都有独立的说明页与可运行示例。</p>
+<h1 class="title is-1 text-primary">One Work UI</h1>
+<p class="subtitle is-5">专为服务端渲染组件化 HTML 优化的 CSS 和基于 Stimulus 的 Javascript 组件库！</p>
+<p>纯 CSS 组件 + Stimulus 行为层：每个组件都有独立的说明页与可运行示例。</p>
 
-  <div class="tags">
-    <span class="tag is-primary is-light"><%= Ui::Doc.count %> 个组件</span>
+<div class="fixed-grid has-2-cols mt-3">
+  <div class="grid">
+    <%= link_to({ controller: 'css/home' }, class: 'cell as-boxed has-column-centered py-3') do %>
+      <h2 class="title">纯 CSS 组件</h2>
+      <span class="tag is-primary is-light"><%= Ui::Doc.count %> 个组件</span>
+    <% end %>
+    <%= link_to({ controller: 'stimulus/home' }, class: 'cell as-boxed has-column-centered py-3') do %>
+      <h2 class="title">Stimulus 组件</h2>
+    <% end %>
   </div>
-
-  <h2 class="title is-5 mt-5">这套文档怎么用</h2>
-  <div class="columns">
-    <div class="column">
-      <div class="box as-boxed">
-        <p class="title is-6">① 左侧目录</p>
-        <p>按 <code>app/javascripts/stimulus</code> 的目录分组。每个链接对应一个 controller action 与一份独立视图。</p>
-      </div>
-    </div>
-    <div class="column">
-      <div class="box as-boxed">
-        <p class="title is-6">② 属性参考</p>
-        <p>Targets / Values / Classes / Outlets / 方法名整理在 <code>config/ui/components.yml</code>，改 JS 后同步该文件即可。</p>
-      </div>
-    </div>
-    <div class="column">
-      <div class="box as-boxed">
-        <p class="title is-6">③ 实时示例</p>
-        <p>示例直接写 <code>data-controller</code>，并复用 stylesheets 里的 Bulma 原生类与二开 <code>as-*</code> 组件。</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="divider"><span>约定与限制</span></div>
-  <div class="notification is-light">
-    <ul>
-      <li><strong>注册链路：</strong><code>app/javascript/application.js</code> 只 <code>import 'rails_ui'</code>，
-          默认注册 com / form / bulma / channels / turbo 五组；antv、wx、qy、douyin、calendar 需要宿主应用额外引入对应 bundle。</li>
-      <li><strong>样式链路：</strong>布局加载 <code>application.css</code>（<code>@forward 'rails_ui/app/stylesheets/application'</code>）。
-          <code>app/stylesheets</code> 是嵌套子模块，文档站只复用、不修改它。</li>
-      <li><strong>controller 名 ≠ CSS 类：</strong><code>menu-popup</code>、<code>seats</code>、<code>showcase</code> 等只是注册名，
-          写 <code>class="menu-popup"</code> 没有任何样式，必须写 <code>data-controller</code> 并搭配 Bulma 类。</li>
-      <li><strong>未编译的孤儿样式：</strong><code>.slide-y</code>、<code>.is-skeleton</code>、<code>.events</code>、
-          <code>.has-animate-color</code> 有源码但没有被 <code>_index.scss</code> 转发，文档页已用红色标签标出。</li>
-      <li>依赖微信 / 企业微信 / 地图 / Action Cable / SSE 的组件，示例以 <code>&lt;template&gt;</code> 结构示意呈现，避免页面报错。</li>
-      <li><strong>数据源：</strong>全部组件文档维护在 <code>config/ui/components.yml</code>（YAML 块标量直接写 HTML/ERB），
-          保存后刷新页面即可生效，Ruby 侧只有一个薄加载器。</li>
-    </ul>
-  </div>
-
-  <h2 class="title is-5 mt-5">也可以读离线文档</h2>
-  <p>仓库内的 <code>docs/STIMULUS.md</code> 收录了全部组件的说明、属性表、最小用法与示例页路径。</p>
 </div>
+
+<h2 class="title is-5 mt-5">这套文档怎么用</h2>
+<div class="columns">
+  <div class="column">
+    <div class="box">
+      <p class="title is-6">① 左侧目录</p>
+      <p>按 <code>app/javascripts/stimulus</code> 的目录分组。每个链接对应一个 controller action 与一份独立视图。</p>
+    </div>
+  </div>
+  <div class="column">
+    <div class="box">
+      <p class="title is-6">② 属性参考</p>
+      <p>Targets / Values / Classes / Outlets / 方法名整理在 <code>config/ui/components.yml</code>，改 JS 后同步该文件即可。</p>
+    </div>
+  </div>
+  <div class="column">
+    <div class="box">
+      <p class="title is-6">③ 实时示例</p>
+      <p>示例直接写 <code>data-controller</code>，并复用 stylesheets 里的 Bulma 原生类与二开 <code>as-*</code> 组件。</p>
+    </div>
+  </div>
+</div>
+
+<div class="divider"><span>约定与限制</span></div>
+<div class="notification is-light">
+  <ul>
+    <li><strong>注册链路：</strong><code>app/javascript/application.js</code> 只 <code>import 'rails_ui'</code>，
+        默认注册 com / form / bulma / channels / turbo 五组；antv、wx、qy、douyin、calendar 需要宿主应用额外引入对应 bundle。</li>
+    <li><strong>样式链路：</strong>布局加载 <code>application.css</code>（<code>@forward 'rails_ui/app/stylesheets/application'</code>）。
+        <code>app/stylesheets</code> 是嵌套子模块，文档站只复用、不修改它。</li>
+    <li><strong>controller 名 ≠ CSS 类：</strong><code>menu-popup</code>、<code>seats</code>、<code>showcase</code> 等只是注册名，
+        写 <code>class="menu-popup"</code> 没有任何样式，必须写 <code>data-controller</code> 并搭配 Bulma 类。</li>
+    <li><strong>未编译的孤儿样式：</strong><code>.slide-y</code>、<code>.is-skeleton</code>、<code>.events</code>、
+        <code>.has-animate-color</code> 有源码但没有被 <code>_index.scss</code> 转发，文档页已用红色标签标出。</li>
+    <li>依赖微信 / 企业微信 / 地图 / Action Cable / SSE 的组件，示例以 <code>&lt;template&gt;</code> 结构示意呈现，避免页面报错。</li>
+    <li><strong>数据源：</strong>全部组件文档维护在 <code>config/ui/components.yml</code>（YAML 块标量直接写 HTML/ERB），
+        保存后刷新页面即可生效，Ruby 侧只有一个薄加载器。</li>
+  </ul>
+</div>
+
+<h2 class="title is-5 mt-5">也可以读离线文档</h2>
+<p>仓库内的 <code>docs/STIMULUS.md</code> 收录了全部组件的说明、属性表、最小用法与示例页路径。</p>
