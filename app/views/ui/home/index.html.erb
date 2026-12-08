@@ -5,11 +5,11 @@
 
 <div class="fixed-grid has-2-cols mt-3">
   <div class="grid">
-    <%= link_to({ controller: 'css/home' }, class: 'cell as-boxed has-column-centered py-3') do %>
+    <%= link_to({ controller: 'css/home' }, class: 'cell button is-primary has-column-centered py-3') do %>
       <h3 class="title">纯 CSS 组件</h3>
       <span class="tag is-primary is-light"><%= Ui::Doc.count %> 个组件</span>
     <% end %>
-    <%= link_to({ controller: 'stimulus/home' }, class: 'cell as-boxed has-column-centered py-3') do %>
+    <%= link_to({ controller: 'stimulus/home' }, class: 'cell button is-info has-column-centered py-3') do %>
       <h3 class="title">Stimulus 组件</h3>
     <% end %>
   </div>
