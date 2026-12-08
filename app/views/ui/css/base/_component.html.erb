@@ -1,0 +1,22 @@
+<h1 class="title is-1 text-centered mb-2"><%= t('.title') %></h1>
+
+<%=
+  link_to(
+    "https://github.com/one-work/rails_ui/blob/main/#{@doc}",
+    target: '_blank',
+    class: 'tags has-addons display-inline-flex mb-3'
+  ) do
+%>
+  <div class="tag is-primary"><%= svg_tag 'github', kind: 'brands' %></div>
+  <span class="tag">查看源码</span>
+<% end %>
+
+<%# @doc.html.html_safe %>
+
+<h2 class="title is-5 mt-5">属性参考</h2>
+
+<div data-controller="highlight">
+  <script type="text/plain" data-highlight-target="example"><%= yield %></script>
+  <div data-highlight-target="preview"></div>
+  <pre class="mt-3 overflow-x-auto"><code data-highlight-target="source" class="language-html"></code></pre>
+</div>

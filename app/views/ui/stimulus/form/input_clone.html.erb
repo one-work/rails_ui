@@ -1,5 +1,3 @@
-<%# form / input-clone —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
 <div data-controller="input-clone" class="box">
   <div data-input-clone-target="template" class="field has-addons">
     <p class="control"><input class="input" name="note[]" placeholder="备注"></p>
@@ -7,4 +5,3 @@
   </div>
   <button type="button" class="button is-small is-link is-light" data-action="click->input-clone#add">添加一行</button>
 </div>
-<% end %>

@@ -1,8 +1,5 @@
-<%# com / clipboard —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
 <div data-controller="clipboard" class="clipboard box">
   <span data-clipboard-target="source" class="truncate">rails_ui · stimulus · clipboard</span>
   <button data-action="click->clipboard#copy" class="copy button is-small is-link is-light">复制</button>
   <span data-clipboard-target="toast" class="tag is-success display-none">已复制</span>
 </div>
-<% end %>

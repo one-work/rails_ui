@@ -1,17 +1,13 @@
-<%# com / tr-actions —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
-  <div class="notification is-warning is-light">
-    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
-    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
-    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
-  </div>
-  <template>
 <table class="table"><tbody>
   <tr data-controller="tr-actions" data-tr-actions-data-value='[{"position":1,"title":"编辑","href":"/ui"}]'>
     <td>示例行</td>
   </tr>
 </tbody></table>
-<template id="template_tr_action"><form class="button_to" method="post"><button class="button"><svg><use href="#edit"></use></svg><span></span></button></form></template>
-<template id="template_tr_link"><a class="button"><svg><use href="#link"></use></svg><span></span></a></template>
-  </template>
-<% end %>
+<template id="template_tr_action">
+  <form class="button_to" method="post">
+    <button class="button"><svg><use href="#edit"></use></svg><span></span></button>
+  </form>
+</template>
+<template id="template_tr_link">
+  <a class="button"><svg><use href="#link"></use></svg><span></span></a>
+</template>

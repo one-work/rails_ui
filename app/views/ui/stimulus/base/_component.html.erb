@@ -1,4 +1,4 @@
-<h1 class="title is-4 mb-2"><%= t('.title') %></h1>
+<h1 class="title is-1 text-centered mb-2"><%= t('.title') %></h1>
 
 <%= link_to "https://github.com/one-work/rails_ui/blob/main/#{@doc.path}", target: '_blank', class: 'tags has-addons display-inline-flex mb-3' do %>
   <div class="tag is-primary"><%= svg_tag 'github', kind: 'brands' %></div>
@@ -8,6 +8,7 @@
 <%= @doc.html.html_safe %>
 
 <h2 class="title is-5 mt-5">属性参考</h2>
+
 <table class="table as-boxed is-striped is-fullwidth">
   <tbody data-controller="stimulus-meta" data-stimulus-meta-ident-value="<%= @doc.identifier %>">
     <tr>

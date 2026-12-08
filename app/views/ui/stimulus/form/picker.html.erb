@@ -1,16 +1,11 @@
-<%# form / picker —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
-  <div class="notification is-warning is-light">
-    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
-    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
-    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
-  </div>
-  <template>
 <div class="box">
   <input id="picker_result" class="input" placeholder="选中的值会出现在这里">
-  <button data-controller="picker" data-picker-id-value="picker_result" data-picker-input-value="研发部"
-          data-action="click->picker#confirmValue" class="button is-small mt-2">回填「研发部」</button>
+  <button
+    data-controller="picker"
+    data-picker-id-value="picker_result"
+    data-picker-input-value="研发部"
+    data-action="click->picker#confirmValue"
+    class="button is-small mt-2"
+  >回填「研发部」</button>
   <p class="is-size-7 mt-2">源码里 confirmValue 还会移除 modal outlet，示例页没有 outlet，因此用结构示意。</p>
 </div>
-  </template>
-<% end %>

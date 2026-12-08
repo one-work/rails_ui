@@ -1,9 +1,10 @@
-<%# form / datetime —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
 <form data-controller="datetime" class="box" action="#" method="get">
   <label class="label">选择日期（会生成 1i/2i/3i 隐藏字段）</label>
-  <input type="date" name="record(started_at)(date)" class="input"
-         data-action="change->datetime#default">
+  <input
+    type="date"
+    name="record(started_at)(date)"
+    class="input"
+    data-action="change->datetime#default"
+  >
   <p class="is-size-7 mt-2">改动后可用开发者工具看到追加的隐藏 input。</p>
 </form>
-<% end %>

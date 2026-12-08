@@ -1,8 +1,5 @@
-<%# com / draw-line —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
 <div data-controller="draw-line" data-action="click->draw-line#link" class="box">
   <span id="line_source" class="tag is-info">源模型</span>
   <span data-id="line_source" class="tag is-light">has_many</span>
   <p class="is-size-7 mt-2">点击容器会按坐标生成 .draw-line（bulma/expand/line.scss）。</p>
 </div>
-<% end %>

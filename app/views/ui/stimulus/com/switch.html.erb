@@ -1,8 +1,5 @@
-<%# com / switch —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
 <div data-controller="switch" class="box">
   <button data-action="click->switch#toggle" class="button is-small is-link is-light">切换显示</button>
   <div data-switch-target="src" class="notification is-light mt-2">区域 A（初始可见）</div>
   <div data-switch-target="src" class="notification is-info is-light mt-2 display-none">区域 B（初始隐藏）</div>
 </div>
-<% end %>

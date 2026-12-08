@@ -10,7 +10,7 @@
           <%= render 'nav' %>
         </div>
         <div class="column min-width-0">
-          <%= yield %>
+          <%= render layout: 'component' do %><%= yield %><% end %>
         </div>
       </main>
     </main>

@@ -1,13 +1,20 @@
-<%# form / time-range —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
 <div data-controller="time-range" class="box">
   <div class="buttons">
-    <button class="button is-small" data-start-at="2026-12-02T09:00" data-finish-at="2026-12-02T18:00" data-action="click->time-range#time">工作日</button>
-    <button class="button is-small" data-start-at="2026-12-05T00:00" data-finish-at="2026-12-06T23:59" data-action="click->time-range#time">周末</button>
+    <button
+      class="button is-small"
+      data-start-at="2026-12-02T09:00"
+      data-finish-at="2026-12-02T18:00"
+      data-action="click->time-range#time"
+    >工作日</button>
+    <button
+      class="button is-small"
+      data-start-at="2026-12-05T00:00"
+      data-finish-at="2026-12-06T23:59"
+      data-action="click->time-range#time"
+    >周末</button>
   </div>
   <div class="field is-grouped">
     <input class="input" data-time-range-target="start" type="datetime-local">
     <input class="input" data-time-range-target="finish" type="datetime-local">
   </div>
 </div>
-<% end %>

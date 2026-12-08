@@ -1,9 +1,6 @@
-<%# com / search —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
 <div data-controller="search" class="field is-grouped">
   <p class="control"><input data-search-target="input" class="input" value="已有关键字" placeholder="搜索"></p>
   <p class="control"><button data-search-target="cancel" class="button display-none">取消</button></p>
   <p class="control"><a data-search-target="filter" class="button is-static">筛选条件</a></p>
 </div>
 <p class="is-size-7">输入框预填了值，因此 connect 后「取消」按钮会显示、「筛选条件」会隐藏。</p>
-<% end %>

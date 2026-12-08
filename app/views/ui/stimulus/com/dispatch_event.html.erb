@@ -1,15 +1,10 @@
-<%# com / dispatch —— 文档数据在 Ui::ComponentCatalog，示例在本文件。 %>
-<%= render layout: 'ui/base/component' do %>
-  <div class="notification is-warning is-light">
-    <strong>结构示意：</strong>该组件依赖外部运行时或会在挂载时产生副作用，
-    下方用 <code>&lt;template&gt;</code> 展示真实 DOM 结构（不会被 Stimulus 连接）。
-    在具备条件的环境中去掉 <code>&lt;template&gt;</code> 包裹即可运行。
-  </div>
-  <template>
-<div data-controller="dispatch" data-dispatch-id-value="demo_modal" data-dispatch-controller-value="modal"
-       data-dispatch-click-value="show" class="box">
+<div
+  data-controller="dispatch"
+  data-dispatch-id-value="demo_modal"
+  data-dispatch-controller-value="modal"
+  data-dispatch-click-value="show"
+  class="box"
+>
   <button data-action="click->dispatch#doClick" class="button is-small">调用 modal outlet 的 show()</button>
   <p class="is-size-7 mt-2">需要页面上存在对应的 modal outlet，此处展示完整 data 属性。</p>
 </div>
-  </template>
-<% end %>

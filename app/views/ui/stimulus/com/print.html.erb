@@ -1,9 +1,7 @@
-<%= render layout: 'ui/base/component' do %>
-  <button
-    data-controller="print"
-    data-print-url-value="/ui"
-    data-print-name-value="ids[]"
-    data-action="click->print#doPrint"
-    class="button is-small"
-  >打印</button>
-<% end %>
+<button
+  data-controller="print"
+  data-print-url-value="/ui"
+  data-print-name-value="ids[]"
+  data-action="click->print#doPrint"
+  class="button is-small"
+>打印</button>
