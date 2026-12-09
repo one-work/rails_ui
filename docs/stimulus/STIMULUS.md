@@ -1,7 +1,8 @@
 # rails_ui Stimulus 组件文档
 
-> 本文件与 `app/views/ui/**` 下的示例页一一对应，数据维护在 `config/ui/components.yml`，
-> 由组件源码、`app/stylesheets` 与 work 项目内真实用法整理而成；本文件是离线快照。
+> 本文件是早期整理的离线快照，仅用于查阅人工补充说明；其中组件数量、注册状态和 API 可能滞后，
+> 均以源码及在线文档页为准。当前在线详情页直接读取 `docs/stimulus/<分组>/<组件>.md` 中的说明，
+> 示例视图负责演示，二者都不再作为独立组件清单。
 > 在线示例：启动应用后访问 `/ui`（文档站首页），侧边栏可跳转每个组件。
 
 ## 约定
@@ -40,7 +41,7 @@
 
 - 源码：`app/javascripts/stimulus/com/admin-actions.js`
 - 注册：是
-- 示例页：`/ui/com/admin_actions`
+- 示例页：`/ui/stimulus/com/admin_actions`
 - Targets：—
 - Values：action (String), data (Object)
 - Classes：—
@@ -72,7 +73,7 @@
 
 - 源码：`app/javascripts/stimulus/com/alert.js`
 - 注册：是
-- 示例页：`/ui/com/alert`
+- 示例页：`/ui/stimulus/com/alert`
 - Targets：—
 - Values：content (String)
 - Classes：—
@@ -99,7 +100,7 @@
 
 - 源码：`app/javascripts/stimulus/com/animate-scroll.js`
 - 注册：是
-- 示例页：`/ui/com/animate_scroll`
+- 示例页：`/ui/stimulus/com/animate_scroll`
 - Targets：scroll
 - Values：speed (Number)
 - Classes：—
@@ -124,7 +125,7 @@
 
 - 源码：`app/javascripts/stimulus/com/animate-typer.js`
 - 注册：是
-- 示例页：`/ui/com/animate_typer`
+- 示例页：`/ui/stimulus/com/animate_typer`
 - Targets：item
 - Values：interval (Number), hold (Number)
 - Classes：—
@@ -157,7 +158,7 @@
 
 - 源码：`app/javascripts/stimulus/com/app.js`
 - 注册：是
-- 示例页：`/ui/com/app`
+- 示例页：`/ui/stimulus/com/app`
 - Targets：—
 - Values：—
 - Classes：—
@@ -186,7 +187,7 @@
 
 - 源码：`app/javascripts/stimulus/com/appear-hidden.js`
 - 注册：是
-- 示例页：`/ui/com/appear_hidden`
+- 示例页：`/ui/stimulus/com/appear_hidden`
 - Targets：—
 - Values：—
 - Classes：—
@@ -210,7 +211,7 @@
 
 - 源码：`app/javascripts/stimulus/com/appear-visible.js`
 - 注册：是
-- 示例页：`/ui/com/appear_visible`
+- 示例页：`/ui/stimulus/com/appear_visible`
 - Targets：—
 - Values：—
 - Classes：—
@@ -240,7 +241,7 @@
 
 - 源码：`app/javascripts/stimulus/com/audio-player.js`
 - 注册：是
-- 示例页：`/ui/com/audio_player`
+- 示例页：`/ui/stimulus/com/audio_player`
 - Targets：—
 - Values：auto (String), url (String), link (String), loop (Boolean), next (Boolean)
 - Classes：—
@@ -266,7 +267,7 @@
 
 - 源码：`app/javascripts/stimulus/com/cable.js`
 - 注册：是
-- 示例页：`/ui/com/cable`
+- 示例页：`/ui/stimulus/com/cable`
 - Targets：—
 - Values：—
 - Classes：—
@@ -293,7 +294,7 @@
 
 - 源码：`app/javascripts/stimulus/com/choice.js`
 - 注册：是
-- 示例页：`/ui/com/choice`
+- 示例页：`/ui/stimulus/com/choice`
 - Targets：template, tag, list, overlay
 - Values：—
 - Classes：—
@@ -331,7 +332,7 @@
 
 - 源码：`app/javascripts/stimulus/com/clipboard.js`
 - 注册：是
-- 示例页：`/ui/com/clipboard`
+- 示例页：`/ui/stimulus/com/clipboard`
 - Targets：source, toast
 - Values：—
 - Classes：—
@@ -369,7 +370,7 @@
 
 - 源码：`app/javascripts/stimulus/com/common.js`
 - 注册：是
-- 示例页：`/ui/com/common`
+- 示例页：`/ui/stimulus/com/common`
 - Targets：—
 - Values：body (String)
 - Classes：—
@@ -402,7 +403,7 @@
 
 - 源码：`app/javascripts/stimulus/com/computed-style.js`
 - 注册：是
-- 示例页：`/ui/com/computed_style`
+- 示例页：`/ui/stimulus/com/computed_style`
 - Targets：aim
 - Values：—
 - Classes：—
@@ -432,7 +433,7 @@
 
 - 源码：`app/javascripts/stimulus/com/count-down.js`
 - 注册：是
-- 示例页：`/ui/com/count_down`
+- 示例页：`/ui/stimulus/com/count_down`
 - Targets：count, hidden, disabled
 - Values：time (Number), base (Number), get (String), reload (Boolean)
 - Classes：—
@@ -463,7 +464,7 @@ data-controller="common count-down"
 
 - 源码：`app/javascripts/stimulus/com/custom.js`
 - 注册：是
-- 示例页：`/ui/com/custom`
+- 示例页：`/ui/stimulus/com/custom`
 - Targets：tip
 - Values：component (String)
 - Classes：—
@@ -498,7 +499,7 @@ data-controller="common count-down"
 
 - 源码：`app/javascripts/stimulus/com/details.js`
 - 注册：是
-- 示例页：`/ui/com/details`
+- 示例页：`/ui/stimulus/com/details`
 - Targets：—
 - Values：—
 - Classes：—
@@ -530,7 +531,7 @@ data-controller="common count-down"
 
 - 源码：`app/javascripts/stimulus/com/dispatch.js`
 - 注册：是
-- 示例页：`/ui/com/dispatch_event`
+- 示例页：`/ui/stimulus/com/dispatch`
 - Targets：—
 - Values：id (String), controller (String), action (String), click (String)
 - Classes：—
@@ -554,7 +555,7 @@ data-controller="common count-down"
 data-controller="dispatch"
 ```
 
-> 备注：依赖 Stimulus outlet（data-dispatch-modal-outlet）；没有 outlet 时点击会报错，示例用结构示意。示例页路径是 /ui/com/dispatch_event：action 不能叫 dispatch，否则会覆盖 ActionController::Metal#dispatch(name, req, res)。
+> 备注：依赖 Stimulus outlet（data-dispatch-modal-outlet）；没有 outlet 时点击会报错，示例用结构示意。示例页路径是 /ui/stimulus/com/dispatch：action 使用 dispatch_event，避免覆盖 ActionController::Metal#dispatch(name, req, res)。
 
 > 示例页以结构示意呈现（外部运行时依赖）。
 
@@ -564,7 +565,7 @@ data-controller="dispatch"
 
 - 源码：`app/javascripts/stimulus/com/draw-line.js`
 - 注册：是
-- 示例页：`/ui/com/draw_line`
+- 示例页：`/ui/stimulus/com/draw_line`
 - Targets：—
 - Values：—
 - Classes：—
@@ -593,7 +594,7 @@ data-controller="dispatch"
 
 - 源码：`app/javascripts/stimulus/com/enter-section.js`
 - 注册：是
-- 示例页：`/ui/com/enter_section`
+- 示例页：`/ui/stimulus/com/enter_section`
 - Targets：order, children
 - Values：threshold (Number), delay (Number)
 - Classes：—
@@ -626,7 +627,7 @@ data-controller="dispatch"
 
 - 源码：`app/javascripts/stimulus/com/fetch-auto.js`
 - 注册：是
-- 示例页：`/ui/com/fetch_auto`
+- 示例页：`/ui/stimulus/com/fetch_auto`
 - Targets：—
 - Values：url (String)
 - Classes：—
@@ -637,7 +638,7 @@ data-controller="dispatch"
 最小用法：
 
 ```html
-<div data-controller="fetch-auto" data-fetch-auto-url-value="/ui/com/notice"></div>
+<div data-controller="fetch-auto" data-fetch-auto-url-value="/ui/stimulus/com/notice"></div>
 ```
 
 > 备注：connect 即跳转，文档站用结构示意，避免打开页面就被重定向。
@@ -650,7 +651,7 @@ data-controller="dispatch"
 
 - 源码：`app/javascripts/stimulus/com/fixed-width.js`
 - 注册：是
-- 示例页：`/ui/com/fixed_width`
+- 示例页：`/ui/stimulus/com/fixed_width`
 - Targets：—
 - Values：—
 - Classes：—
@@ -670,7 +671,7 @@ data-controller="dispatch"
 
 - 源码：`app/javascripts/stimulus/com/frame-reload.js`
 - 注册：是
-- 示例页：`/ui/com/frame_reload`
+- 示例页：`/ui/stimulus/com/frame_reload`
 - Targets：—
 - Values：—
 - Classes：—
@@ -694,7 +695,7 @@ data-controller="dispatch"
 
 - 源码：`app/javascripts/stimulus/com/geo.js`
 - 注册：是
-- 示例页：`/ui/com/geo`
+- 示例页：`/ui/stimulus/com/geo`
 - Targets：—
 - Values：assign (Boolean)
 - Classes：—
@@ -725,7 +726,7 @@ data-controller="dispatch"
 
 - 源码：`app/javascripts/stimulus/com/gif.js`
 - 注册：是
-- 示例页：`/ui/com/gif`
+- 示例页：`/ui/stimulus/com/gif`
 - Targets：—
 - Values：duration (Number)
 - Classes：—
@@ -751,7 +752,7 @@ data-controller="dispatch"
 
 - 源码：`app/javascripts/stimulus/com/history-back.js`
 - 注册：是
-- 示例页：`/ui/com/history_back`
+- 示例页：`/ui/stimulus/com/history_back`
 - Targets：—
 - Values：url (String)
 - Classes：—
@@ -778,7 +779,7 @@ Turbo 历史栈导航：direct() 按 sessionStorage 里记录的位置回退到�
 
 - 源码：`app/javascripts/stimulus/com/history.js`
 - 注册：是
-- 示例页：`/ui/com/history`
+- 示例页：`/ui/stimulus/com/history`
 - Targets：—
 - Values：url (String)
 - Classes：—
@@ -809,7 +810,7 @@ Turbo 历史栈导航：direct() 按 sessionStorage 里记录的位置回退到�
 
 - 源码：`app/javascripts/stimulus/com/hover.js`
 - 注册：是
-- 示例页：`/ui/com/hover`
+- 示例页：`/ui/stimulus/com/hover`
 - Targets：card
 - Values：url (String)
 - Classes：—
@@ -838,7 +839,7 @@ Turbo 历史栈导航：direct() 按 sessionStorage 里记录的位置回退到�
 
 - 源码：`app/javascripts/stimulus/com/mask.js`
 - 注册：是
-- 示例页：`/ui/com/mask`
+- 示例页：`/ui/stimulus/com/mask`
 - Targets：—
 - Values：—
 - Classes：—
@@ -867,7 +868,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/notice.js`
 - 注册：是
-- 示例页：`/ui/com/notice`
+- 示例页：`/ui/stimulus/com/notice`
 - Targets：progress
 - Values：duration (Number)
 - Classes：—
@@ -901,7 +902,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/page.js`
 - 注册：是
-- 示例页：`/ui/com/page`
+- 示例页：`/ui/stimulus/com/page`
 - Targets：sentinel
 - Values：url (String)
 - Classes：—
@@ -934,7 +935,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/player.js`
 - 注册：是
-- 示例页：`/ui/com/player`
+- 示例页：`/ui/stimulus/com/player`
 - Targets：media, progress, cover, hide
 - Values：show (String)
 - Classes：—
@@ -971,7 +972,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/preview.js`
 - 注册：是
-- 示例页：`/ui/com/preview`
+- 示例页：`/ui/stimulus/com/preview`
 - Targets：window, preview, image, position, title
 - Values：hover (String)
 - Classes：—
@@ -1012,7 +1013,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/print.js`
 - 注册：是
-- 示例页：`/ui/com/print`
+- 示例页：`/ui/stimulus/com/print`
 - Targets：—
 - Values：url (String), name (String), hidden (Boolean)
 - Classes：—
@@ -1043,7 +1044,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/qy-login.js`
 - 注册：是
-- 示例页：`/ui/com/qy_login`
+- 示例页：`/ui/stimulus/com/qy_login`
 - Targets：—
 - Values：options (Object)
 - Classes：—
@@ -1074,7 +1075,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/report.js`
 - 注册：是
-- 示例页：`/ui/com/report`
+- 示例页：`/ui/stimulus/com/report`
 - Targets：—
 - Values：—
 - Classes：—
@@ -1098,7 +1099,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/scroll-next.js`
 - 注册：是
-- 示例页：`/ui/com/scroll_next`
+- 示例页：`/ui/stimulus/com/scroll_next`
 - Targets：—
 - Values：content (String)
 - Classes：—
@@ -1121,7 +1122,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/scroll.js`
 - 注册：是
-- 示例页：`/ui/com/scroll`
+- 示例页：`/ui/stimulus/com/scroll`
 - Targets：—
 - Values：—
 - Classes：—
@@ -1148,7 +1149,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/search.js`
 - 注册：是
-- 示例页：`/ui/com/search`
+- 示例页：`/ui/stimulus/com/search`
 - Targets：input, cancel, filter
 - Values：—
 - Classes：—
@@ -1181,7 +1182,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/seats.js`
 - 注册：是
-- 示例页：`/ui/com/seats`
+- 示例页：`/ui/stimulus/com/seats`
 - Targets：price, form
 - Values：seat (Object)
 - Classes：—
@@ -1211,7 +1212,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/show.js`
 - 注册：是
-- 示例页：`/ui/com/show`
+- 示例页：`/ui/stimulus/com/show`
 - Targets：src, item, check, hidden
 - Values：toggle (String)
 - Classes：—
@@ -1242,7 +1243,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/showcase.js`
 - 注册：是
-- 示例页：`/ui/com/showcase`
+- 示例页：`/ui/stimulus/com/showcase`
 - Targets：window, image
 - Values：hover (String)
 - Classes：—
@@ -1279,7 +1280,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/slide.js`
 - 注册：是
-- 示例页：`/ui/com/slide`
+- 示例页：`/ui/stimulus/com/slide`
 - Targets：container, dot
 - Values：delay (Number)
 - Classes：—
@@ -1315,7 +1316,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/slide_y.js`
 - 注册：是
-- 示例页：`/ui/com/slide_y`
+- 示例页：`/ui/stimulus/com/slide_y`
 - Targets：—
 - Values：—
 - Classes：—
@@ -1352,7 +1353,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/sticky-bottom.js`
 - 注册：是
-- 示例页：`/ui/com/sticky_bottom`
+- 示例页：`/ui/stimulus/com/sticky_bottom`
 - Targets：order, children
 - Values：threshold (Number), delay (Number)
 - Classes：—
@@ -1375,7 +1376,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/swipe.js`
 - 注册：是
-- 示例页：`/ui/com/swipe`
+- 示例页：`/ui/stimulus/com/swipe`
 - Targets：open
 - Values：—
 - Classes：—
@@ -1408,7 +1409,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/switch.js`
 - 注册：是
-- 示例页：`/ui/com/switch`
+- 示例页：`/ui/stimulus/com/switch`
 - Targets：src
 - Values：—
 - Classes：—
@@ -1438,7 +1439,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/tabs.js`
 - 注册：是
-- 示例页：`/ui/com/tabs`
+- 示例页：`/ui/stimulus/com/tabs`
 - Targets：—
 - Values：—
 - Classes：—
@@ -1470,7 +1471,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/time.js`
 - 注册：是
-- 示例页：`/ui/com/time`
+- 示例页：`/ui/stimulus/com/time`
 - Targets：—
 - Values：localized (Boolean), locale (String)
 - Classes：—
@@ -1500,7 +1501,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/time-count.js`
 - 注册：是
-- 示例页：`/ui/com/time_count`
+- 示例页：`/ui/stimulus/com/time_count`
 - Targets：—
 - Values：time (String), diff (Array)
 - Classes：—
@@ -1529,7 +1530,7 @@ data-controller="mask"
 
 - 源码：`app/javascripts/stimulus/com/tr-actions.js`
 - 注册：是
-- 示例页：`/ui/com/tr_actions`
+- 示例页：`/ui/stimulus/com/tr_actions`
 - Targets：—
 - Values：action (String), link (String), data (Array)
 - Classes：—
@@ -1561,7 +1562,7 @@ controller: 'tree show tr-actions',
 
 - 源码：`app/javascripts/stimulus/com/tree.js`
 - 注册：是
-- 示例页：`/ui/com/tree`
+- 示例页：`/ui/stimulus/com/tree`
 - Targets：item
 - Values：—
 - Classes：—
@@ -1595,7 +1596,7 @@ controller: 'tree show tr-actions',
 
 - 源码：`app/javascripts/stimulus/com/tree_remote.js`
 - 注册：是
-- 示例页：`/ui/com/tree_remote`
+- 示例页：`/ui/stimulus/com/tree_remote`
 - Targets：item, checkbox
 - Values：hide (Boolean)
 - Classes：—
@@ -1628,7 +1629,7 @@ controller: 'tree show tr-actions',
 
 - 源码：`app/javascripts/stimulus/com/video.js`
 - 注册：是
-- 示例页：`/ui/com/video`
+- 示例页：`/ui/stimulus/com/video`
 - Targets：—
 - Values：—
 - Classes：—
@@ -1654,7 +1655,7 @@ controller: 'tree show tr-actions',
 
 - 源码：`app/javascripts/stimulus/com/visit.js`
 - 注册：是
-- 示例页：`/ui/com/visit`
+- 示例页：`/ui/stimulus/com/visit`
 - Targets：—
 - Values：url (String), frame (String), reload (Boolean), method (String), params (Object), later (Number), modal (String), headers (Object)
 - Classes：—
@@ -1685,7 +1686,7 @@ controller: 'tree show tr-actions',
 
 - 源码：`app/javascripts/stimulus/com/sortable.js`
 - 注册：是
-- 示例页：`/ui/com/sortable`
+- 示例页：`/ui/stimulus/com/sortable`
 - Targets：—
 - Values：handle (String)
 - Classes：—
@@ -1717,7 +1718,7 @@ sortable 的第二个注册名（同一个 SortableController）：项目里在�
 
 - 源码：`app/javascripts/stimulus/com/sortable.js`
 - 注册：是
-- 示例页：`/ui/com/sort`
+- 示例页：`/ui/stimulus/com/sort`
 - Targets：—
 - Values：handle (String)
 - Classes：—
@@ -1753,7 +1754,7 @@ sortable 的第二个注册名（同一个 SortableController）：项目里在�
 
 - 源码：`app/javascripts/stimulus/form/amap.js`
 - 注册：是
-- 示例页：`/ui/form/amap`
+- 示例页：`/ui/stimulus/form/amap`
 - Targets：container, input, address
 - Values：key (String), code (String), geo (Object), auto (Boolean)
 - Classes：—
@@ -1789,7 +1790,7 @@ data-controller="amap"
 
 - 源码：`app/javascripts/stimulus/form/assign.js`
 - 注册：是
-- 示例页：`/ui/form/assign`
+- 示例页：`/ui/stimulus/form/assign`
 - Targets：—
 - Values：goal (String)
 - Classes：—
@@ -1810,7 +1811,7 @@ data-controller="amap"
 
 - 源码：`app/javascripts/stimulus/form/button-to.js`
 - 注册：是
-- 示例页：`/ui/form/button_to`
+- 示例页：`/ui/stimulus/form/button_to`
 - Targets：—
 - Values：mappings (Object)
 - Classes：—
@@ -1840,7 +1841,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/check.js`
 - 注册：是
-- 示例页：`/ui/form/check`
+- 示例页：`/ui/stimulus/form/check`
 - Targets：all
 - Values：container (String), range (String), total (String), ids (String), forms (String)
 - Classes：—
@@ -1874,7 +1875,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/coeff.js`
 - 注册：是
-- 示例页：`/ui/form/coeff`
+- 示例页：`/ui/stimulus/form/coeff`
 - Targets：quantity, total, single
 - Values：—
 - Classes：—
@@ -1906,7 +1907,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/color-range.js`
 - 注册：是
-- 示例页：`/ui/form/color_range`
+- 示例页：`/ui/stimulus/form/color_range`
 - Targets：hue, saturation, lightness
 - Values：id (String)
 - Classes：—
@@ -1940,7 +1941,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/datetime.js`
 - 注册：是
-- 示例页：`/ui/form/datetime`
+- 示例页：`/ui/stimulus/form/datetime`
 - Targets：—
 - Values：—
 - Classes：—
@@ -1969,7 +1970,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/enter.js`
 - 注册：是
-- 示例页：`/ui/form/enter`
+- 示例页：`/ui/stimulus/form/enter`
 - Targets：input
 - Values：index (Number), label (Boolean)
 - Classes：—
@@ -2001,7 +2002,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/equal.js`
 - 注册：是
-- 示例页：`/ui/form/equal`
+- 示例页：`/ui/stimulus/form/equal`
 - Targets：goal
 - Values：plus (Object)
 - Classes：—
@@ -2031,7 +2032,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/field.js`
 - 注册：是
-- 示例页：`/ui/form/field`
+- 示例页：`/ui/stimulus/form/field`
 - Targets：—
 - Values：index (Number), label (String), body (String)
 - Classes：—
@@ -2062,7 +2063,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/filter-input.js`
 - 注册：是
-- 示例页：`/ui/form/filter_input`
+- 示例页：`/ui/stimulus/form/filter_input`
 - Targets：—
 - Values：—
 - Classes：—
@@ -2097,7 +2098,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/former.js`
 - 注册：是
-- 示例页：`/ui/form/former`
+- 示例页：`/ui/stimulus/form/former`
 - Targets：—
 - Values：id (String), url (String)
 - Classes：—
@@ -2122,7 +2123,7 @@ form: { id: 'verify_token', data: { controller: 'button-to', button_to_mappings_
 
 - 源码：`app/javascripts/stimulus/form/indeterminate.js`
 - 注册：是
-- 示例页：`/ui/form/indeterminate`
+- 示例页：`/ui/stimulus/form/indeterminate`
 - Targets：—
 - Values：partial (Boolean)
 - Classes：—
@@ -2149,7 +2150,7 @@ data: { controller: 'indeterminate', indeterminate_partial_value: @cart.partly_c
 
 - 源码：`app/javascripts/stimulus/form/form.js`
 - 注册：是
-- 示例页：`/ui/form/form`
+- 示例页：`/ui/stimulus/form/form`
 - Targets：—
 - Values：css (String), visible (Number)
 - Classes：—
@@ -2180,7 +2181,7 @@ data: { controller: 'indeterminate', indeterminate_partial_value: @cart.partly_c
 
 - 源码：`app/javascripts/stimulus/form/input.js`
 - 注册：是
-- 示例页：`/ui/form/input`
+- 示例页：`/ui/stimulus/form/input`
 - Targets：checkbox
 - Values：force (Boolean)
 - Classes：—
@@ -2210,7 +2211,7 @@ data: { controller: 'indeterminate', indeterminate_partial_value: @cart.partly_c
 
 - 源码：`app/javascripts/stimulus/form/input-clone.js`
 - 注册：是
-- 示例页：`/ui/form/input_clone`
+- 示例页：`/ui/stimulus/form/input_clone`
 - Targets：template
 - Values：—
 - Classes：—
@@ -2234,7 +2235,7 @@ data: { controller: 'indeterminate', indeterminate_partial_value: @cart.partly_c
 
 - 源码：`app/javascripts/stimulus/form/input-select.js`
 - 注册：是
-- 示例页：`/ui/form/input_select`
+- 示例页：`/ui/stimulus/form/input_select`
 - Targets：input
 - Values：—
 - Classes：—
@@ -2269,7 +2270,7 @@ data: { controller: 'indeterminate', indeterminate_partial_value: @cart.partly_c
 
 - 源码：`app/javascripts/stimulus/form/keyboard.js`
 - 注册：是
-- 示例页：`/ui/form/keyboard`
+- 示例页：`/ui/stimulus/form/keyboard`
 - Targets：submit
 - Values：id (String), dot (String), digit (Number)
 - Classes：—
@@ -2303,7 +2304,7 @@ data-controller="keyboard"
 
 - 源码：`app/javascripts/stimulus/form/modify.js`
 - 注册：是
-- 示例页：`/ui/form/modify`
+- 示例页：`/ui/stimulus/form/modify`
 - Targets：input
 - Values：step (Number), submit (Boolean), total (Number), quantity (String)
 - Classes：—
@@ -2335,7 +2336,7 @@ data-controller="keyboard"
 
 - 源码：`app/javascripts/stimulus/form/picker.js`
 - 注册：是
-- 示例页：`/ui/form/picker`
+- 示例页：`/ui/stimulus/form/picker`
 - Targets：—
 - Values：id (String), input (String)
 - Classes：—
@@ -2360,7 +2361,7 @@ ActiveStorage 直传图片：upload() 逐个文件做本地预览并创建 Direc
 
 - 源码：`app/javascripts/stimulus/form/picture.js`
 - 注册：是
-- 示例页：`/ui/form/picture`
+- 示例页：`/ui/stimulus/form/picture`
 - Targets：src, filename, preview, upload, icon
 - Values：—
 - Classes：—
@@ -2397,7 +2398,7 @@ ActiveStorage 直传图片：upload() 逐个文件做本地预览并创建 Direc
 
 - 源码：`app/javascripts/stimulus/form/picture-select.js`
 - 注册：是
-- 示例页：`/ui/form/picture_select`
+- 示例页：`/ui/stimulus/form/picture_select`
 - Targets：—
 - Values：id (String), input (String)
 - Classes：—
@@ -2429,7 +2430,7 @@ data-controller="picture-select"
 
 - 源码：`app/javascripts/stimulus/form/qq-map.js`
 - 注册：是
-- 示例页：`/ui/form/qq_map`
+- 示例页：`/ui/stimulus/form/qq_map`
 - Targets：load, map
 - Values：name (String), index (Number), key (String), geo (Object)
 - Classes：—
@@ -2462,7 +2463,7 @@ data-controller="picture-select"
 
 - 源码：`app/javascripts/stimulus/form/search-input.js`
 - 注册：是
-- 示例页：`/ui/form/search_input`
+- 示例页：`/ui/stimulus/form/search_input`
 - Targets：input, content, submit
 - Values：url (String)
 - Classes：—
@@ -2497,7 +2498,7 @@ data-controller="picture-select"
 
 - 源码：`app/javascripts/stimulus/form/single-input.js`
 - 注册：是
-- 示例页：`/ui/form/single_input`
+- 示例页：`/ui/stimulus/form/single_input`
 - Targets：input, select
 - Values：—
 - Classes：—
@@ -2531,7 +2532,7 @@ Server-Sent Events 接收：connect 用 url value 建立 EventSource，监听 me
 
 - 源码：`app/javascripts/stimulus/form/sse.js`
 - 注册：是
-- 示例页：`/ui/form/sse`
+- 示例页：`/ui/stimulus/form/sse`
 - Targets：—
 - Values：url (String), id (String)
 - Classes：—
@@ -2563,7 +2564,7 @@ SSE 表单提交：commit() 阻止默认提交、清空表单、克隆 sse-send 
 
 - 源码：`app/javascripts/stimulus/form/sse-form.js`
 - 注册：是
-- 示例页：`/ui/form/sse_form`
+- 示例页：`/ui/stimulus/form/sse_form`
 - Targets：—
 - Values：—
 - Classes：—
@@ -2589,7 +2590,7 @@ SSE 消息气泡（接收侧）：只有 content target，作为 sse-form 的 ou
 
 - 源码：`app/javascripts/stimulus/form/sse-receive.js`
 - 注册：是
-- 示例页：`/ui/form/sse_receive`
+- 示例页：`/ui/stimulus/form/sse_receive`
 - Targets：content
 - Values：—
 - Classes：—
@@ -2612,7 +2613,7 @@ SSE 消息气泡（发送侧）：只有 content target，sse-form 提交时克�
 
 - 源码：`app/javascripts/stimulus/form/sse-send.js`
 - 注册：是
-- 示例页：`/ui/form/sse_send`
+- 示例页：`/ui/stimulus/form/sse_send`
 - Targets：content
 - Values：—
 - Classes：—
@@ -2642,7 +2643,7 @@ SSE 消息气泡（发送侧）：只有 content target，sse-form 提交时克�
 
 - 源码：`app/javascripts/stimulus/form/taxon.js`
 - 注册：是
-- 示例页：`/ui/form/taxon`
+- 示例页：`/ui/stimulus/form/taxon`
 - Targets：—
 - Values：url (String), title (String), params (Object)
 - Classes：—
@@ -2676,7 +2677,7 @@ data-controller="taxon" data-taxon-url-value="nodes/children" data-taxon-title-v
 
 - 源码：`app/javascripts/stimulus/form/time-range.js`
 - 注册：是
-- 示例页：`/ui/form/time_range`
+- 示例页：`/ui/stimulus/form/time_range`
 - Targets：start, finish
 - Values：—
 - Classes：—
@@ -2708,7 +2709,7 @@ data-controller="taxon" data-taxon-url-value="nodes/children" data-taxon-title-v
 
 - 源码：`app/javascripts/stimulus/form/total.js`
 - 注册：是
-- 示例页：`/ui/form/total`
+- 示例页：`/ui/stimulus/form/total`
 - Targets：reduce, profit, total
 - Values：—
 - Classes：—
@@ -2740,7 +2741,7 @@ data-controller="taxon" data-taxon-url-value="nodes/children" data-taxon-title-v
 
 - 源码：`app/javascripts/stimulus/form/typer.js`
 - 注册：是
-- 示例页：`/ui/form/typer`
+- 示例页：`/ui/stimulus/form/typer`
 - Targets：input, value, content
 - Values：url (String)
 - Classes：—
@@ -2776,7 +2777,7 @@ data-controller="taxon" data-taxon-url-value="nodes/children" data-taxon-title-v
 
 - 源码：`app/javascripts/stimulus/form/typer-local.js`
 - 注册：是
-- 示例页：`/ui/form/typer_local`
+- 示例页：`/ui/stimulus/form/typer_local`
 - Targets：input, value, content, container
 - Values：url (String)
 - Classes：—
@@ -2809,7 +2810,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 
 - 源码：`app/javascripts/stimulus/bulma/auto-active.js`
 - 注册：是
-- 示例页：`/ui/bulma/auto_active`
+- 示例页：`/ui/stimulus/bulma/auto_active`
 - Targets：—
 - Values：—
 - Classes：—
@@ -2822,7 +2823,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 最小用法：
 
 ```html
-<a data-controller="auto-active" href="/ui/bulma/auto_active" class="menu-item">当前页</a>
+<a data-controller="auto-active" href="/ui/stimulus/bulma/auto_active" class="menu-item">当前页</a>
 ```
 
 > 备注：只适用于带 pathname 的元素（a / area）；.menu-item.is-active 的样式来自 bulma/components/menu_ext.scss。
@@ -2833,7 +2834,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 
 - 源码：`app/javascripts/stimulus/bulma/dropdown.js`
 - 注册：是
-- 示例页：`/ui/bulma/bulma_dropdown`
+- 示例页：`/ui/stimulus/bulma/bulma_dropdown`
 - Targets：—
 - Values：—
 - Classes：—
@@ -2865,7 +2866,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 
 - 源码：`app/javascripts/stimulus/bulma/menu.js`
 - 注册：是
-- 示例页：`/ui/bulma/menu`
+- 示例页：`/ui/stimulus/bulma/menu`
 - Targets：—
 - Values：—
 - Classes：—
@@ -2897,7 +2898,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 
 - 源码：`app/javascripts/stimulus/bulma/menu-popup.js`
 - 注册：是
-- 示例页：`/ui/bulma/menu_popup`
+- 示例页：`/ui/stimulus/bulma/menu_popup`
 - Targets：trigger, aim
 - Values：openClass (String), closeClass (String)
 - Classes：—
@@ -2930,7 +2931,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 
 - 源码：`app/javascripts/stimulus/bulma/modal.js`
 - 注册：是
-- 示例页：`/ui/bulma/modal`
+- 示例页：`/ui/stimulus/bulma/modal`
 - Targets：—
 - Values：—
 - Classes：—
@@ -2969,7 +2970,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 
 - 源码：`app/javascripts/stimulus/bulma/navbar.js`
 - 注册：是
-- 示例页：`/ui/bulma/navbar`
+- 示例页：`/ui/stimulus/bulma/navbar`
 - Targets：menu, old, new
 - Values：scroll (Boolean)
 - Classes：old, new
@@ -3003,7 +3004,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 
 - 源码：`app/javascripts/stimulus/bulma/popup.js`
 - 注册：是
-- 示例页：`/ui/bulma/popup`
+- 示例页：`/ui/stimulus/bulma/popup`
 - Targets：popup, menu, overlay
 - Values：—
 - Classes：—
@@ -3041,7 +3042,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 
 - 源码：`app/javascripts/stimulus/bulma/skeleton.js`
 - 注册：是
-- 示例页：`/ui/bulma/skeleton`
+- 示例页：`/ui/stimulus/bulma/skeleton`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3079,7 +3080,7 @@ Bulma 组件的开合与状态切换，复用 app/stylesheets/bulma 原生与 *_
 - 源码：`app/javascripts/stimulus/antv/bar.js`
 - 注册：是
 - 额外入口：`antv.js`
-- 示例页：`/ui/antv/antv_bar`
+- 示例页：`/ui/stimulus/antv/antv_bar`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3109,7 +3110,7 @@ data-controller="antv-bar"
 - 源码：`app/javascripts/stimulus/antv/line.js`
 - 注册：是
 - 额外入口：`antv.js`
-- 示例页：`/ui/antv/antv_line`
+- 示例页：`/ui/stimulus/antv/antv_line`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3138,7 +3139,7 @@ data-controller="antv-bar"
 - 源码：`app/javascripts/stimulus/antv/pie.js`
 - 注册：是
 - 额外入口：`antv.js`
-- 示例页：`/ui/antv/antv_pie`
+- 示例页：`/ui/stimulus/antv/antv_pie`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3159,7 +3160,7 @@ data-controller="antv-bar"
 - 源码：`app/javascripts/stimulus/antv/line-multi.js`
 - 注册：是
 - 额外入口：`antv.js`
-- 示例页：`/ui/antv/antv_line_multi`
+- 示例页：`/ui/stimulus/antv/antv_line_multi`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3184,7 +3185,7 @@ data-controller="antv-bar"
 - 源码：`app/javascripts/stimulus/antv/line-x.js`
 - 注册：是
 - 额外入口：`antv.js`
-- 示例页：`/ui/antv/antv_line_x`
+- 示例页：`/ui/stimulus/antv/antv_line_x`
 - Targets：—
 - Values：style (Object), labels (Object)
 - Classes：—
@@ -3213,7 +3214,7 @@ FullCalendar 月视图：用 dayGridPlugin 渲染 dayGridMonth，eventSources �
 - 源码：`app/javascripts/stimulus/calendar/month.js`
 - 注册：是
 - 额外入口：`宿主应用需新增 calendar.js`
-- 示例页：`/ui/calendar/calendar_month`
+- 示例页：`/ui/stimulus/calendar/calendar_month`
 - Targets：—
 - Values：url (String), urls (Array)
 - Classes：—
@@ -3250,7 +3251,7 @@ Action Cable 订阅封装，随 application.js 默认注册；需要服务端频
 
 - 源码：`app/javascripts/stimulus/channels/log_channel.js`
 - 注册：是
-- 示例页：`/ui/channels/log_channel`
+- 示例页：`/ui/stimulus/channels/log_channel`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3281,7 +3282,7 @@ data-controller="log-channel"
 
 - 源码：`app/javascripts/stimulus/channels/notice_channel.js`
 - 注册：是
-- 示例页：`/ui/channels/notice_channel`
+- 示例页：`/ui/stimulus/channels/notice_channel`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3314,7 +3315,7 @@ data: { controller: 'notice-channel', turbo_frame: 'main' }
 
 - 源码：`app/javascripts/stimulus/channels/session_channel.js`
 - 注册：是
-- 示例页：`/ui/channels/session_channel`
+- 示例页：`/ui/stimulus/channels/session_channel`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3345,7 +3346,7 @@ data: { controller: 'notice-channel', turbo_frame: 'main' }
 
 - 源码：`app/javascripts/stimulus/channels/session_init_channel.js`
 - 注册：是
-- 示例页：`/ui/channels/session_init_channel`
+- 示例页：`/ui/stimulus/channels/session_init_channel`
 - Targets：—
 - Values：url (String)
 - Classes：—
@@ -3377,7 +3378,7 @@ controller: 'session-init-channel', **{ session_init_channel_url_value: ENV['AUT
 
 - 源码：`app/javascripts/stimulus/channels/session_login_channel.js`
 - 注册：是
-- 示例页：`/ui/channels/session_login_channel`
+- 示例页：`/ui/stimulus/channels/session_login_channel`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3407,7 +3408,7 @@ data: { controller: 'session-login-channel' }, id: 'login_qrcode'
 
 - 源码：`app/javascripts/stimulus/channels/done_channel.js`
 - 注册：是
-- 示例页：`/ui/channels/done`
+- 示例页：`/ui/stimulus/channels/done`
 - Targets：—
 - Values：content (String)
 - Classes：—
@@ -3441,7 +3442,7 @@ Turbo Frame 辅助组件，随 application.js 默认注册。
 
 - 源码：`app/javascripts/stimulus/turbo/frame-append.js`
 - 注册：是
-- 示例页：`/ui/turbo/frame_append`
+- 示例页：`/ui/stimulus/turbo/frame_append`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3474,7 +3475,7 @@ Turbo Frame 辅助组件，随 application.js 默认注册。
 
 - 源码：`app/javascripts/stimulus/turbo/frame-update.js`
 - 注册：是
-- 示例页：`/ui/turbo/frame_update`
+- 示例页：`/ui/stimulus/turbo/frame_update`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3506,7 +3507,7 @@ Turbo Frame 辅助组件，随 application.js 默认注册。
 - 源码：`app/javascripts/stimulus/wx/mini-program.js`
 - 注册：是
 - 额外入口：`wechat.js / wx.js`
-- 示例页：`/ui/wx/mini_program`
+- 示例页：`/ui/stimulus/wx/mini_program`
 - Targets：show, hidden
 - Values：—
 - Classes：—
@@ -3540,7 +3541,7 @@ data-controller="mini-program"
 - 源码：`app/javascripts/stimulus/wx/mp-message.js`
 - 注册：是
 - 额外入口：`wechat.js / wx.js`
-- 示例页：`/ui/wx/mp_message`
+- 示例页：`/ui/stimulus/wx/mp_message`
 - Targets：—
 - Values：data (Object)
 - Classes：—
@@ -3572,7 +3573,7 @@ data-controller="mp-message"
 - 源码：`app/javascripts/stimulus/wx/scan.js`
 - 注册：是
 - 额外入口：`wechat.js / wx.js`
-- 示例页：`/ui/wx/scan`
+- 示例页：`/ui/stimulus/wx/scan`
 - Targets：input
 - Values：debug (Boolean), params (Object), form (String), regex (String)
 - Classes：—
@@ -3607,7 +3608,7 @@ data-controller="mp-message"
 - 源码：`app/javascripts/stimulus/wx/wechat.js`
 - 注册：是
 - 额外入口：`wechat.js / wx.js`
-- 示例页：`/ui/wx/wechat`
+- 示例页：`/ui/stimulus/wx/wechat`
 - Targets：preview, media
 - Values：address (String), url (String)
 - Classes：—
@@ -3644,7 +3645,7 @@ data-controller="mp-message"
 - 源码：`app/javascripts/stimulus/wx/wx-menu.js`
 - 注册：是
 - 额外入口：`wechat.js / wx.js`
-- 示例页：`/ui/wx/wx_menu`
+- 示例页：`/ui/stimulus/wx/wx_menu`
 - Targets：—
 - Values：list (Array)
 - Classes：—
@@ -3677,7 +3678,7 @@ data-controller="wx-share wx-menu"
 - 源码：`app/javascripts/stimulus/wx/wx-share.js`
 - 注册：是
 - 额外入口：`wechat.js / wx.js`
-- 示例页：`/ui/wx/wx_share`
+- 示例页：`/ui/stimulus/wx/wx_share`
 - Targets：—
 - Values：title (String), desc (String), link (String), content (String), image (String)
 - Classes：—
@@ -3711,7 +3712,7 @@ data-controller="wx-share"
 - 源码：`app/javascripts/stimulus/wx/wxpay.js`
 - 注册：是
 - 额外入口：`wechat.js / wx.js`
-- 示例页：`/ui/wx/wxpay`
+- 示例页：`/ui/stimulus/wx/wxpay`
 - Targets：load
 - Values：options (Object), params (Object), debug (Boolean), auto (Boolean)
 - Classes：—
@@ -3748,7 +3749,7 @@ data-controller="wxpay"
 - 源码：`app/javascripts/stimulus/qy/open-data.js`
 - 注册：是
 - 额外入口：`qy.js`
-- 示例页：`/ui/qy/open_data`
+- 示例页：`/ui/stimulus/qy/open_data`
 - Targets：tag
 - Values：url (String)
 - Classes：—
@@ -3782,7 +3783,7 @@ data-controller="wxpay"
 - 源码：`app/javascripts/stimulus/qy/share-moment.js`
 - 注册：是
 - 额外入口：`qy.js`
-- 示例页：`/ui/qy/share_moment`
+- 示例页：`/ui/stimulus/qy/share_moment`
 - Targets：—
 - Values：text (String), images (Array)
 - Classes：—
@@ -3820,7 +3821,7 @@ data-controller="share-moment"
 - 源码：`app/javascripts/stimulus/douyin/douyin-program.js`
 - 注册：是
 - 额外入口：`douyin.js`
-- 示例页：`/ui/douyin/douyin_program`
+- 示例页：`/ui/stimulus/douyin/douyin_program`
 - Targets：show, hidden
 - Values：—
 - Classes：—
@@ -3856,7 +3857,7 @@ data-controller="douyin-program"
 
 - 源码：`app/javascripts/stimulus/com/appear.js`
 - 注册：否（分组注册文件中未出现）
-- 示例页：`/ui/extra/appear`
+- 示例页：`/ui/stimulus/com/appear`
 - Targets：—
 - Values：—
 - Classes：—
@@ -3880,7 +3881,7 @@ Marp 幻灯片播放器：从 url value 拉取 JSON（css / html / 备注），�
 
 - 源码：`app/javascripts/stimulus/com/marp.js`
 - 注册：否（分组注册文件中未出现）
-- 示例页：`/ui/extra/marp`
+- 示例页：`/ui/stimulus/com/marp`
 - Targets：container
 - Values：url (String)
 - Classes：—
@@ -3912,7 +3913,7 @@ Marp 幻灯片播放器：从 url value 拉取 JSON（css / html / 备注），�
 
 - 源码：`app/javascripts/stimulus/form/signature.js`
 - 注册：否（分组注册文件中未出现）
-- 示例页：`/ui/extra/signature`
+- 示例页：`/ui/stimulus/form/signature`
 - Targets：—
 - Values：—
 - Classes：—
