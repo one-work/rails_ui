@@ -10,15 +10,15 @@ Prism.hooks.add('wrap', env => {
 })
 
 export default class extends Controller {
-  static targets = ['source', 'preview', 'code', 'copyButton']
+  static targets = ['example', 'preview', 'code', 'copyButton']
   static values = {
     language: { type: String, default: 'html' }
   }
 
   connect() {
-    this.rawSource = this.sourceTarget.textContent.trim()
+    this.rawSource = this.exampleTarget.textContent.trim()
     this.previewTarget.innerHTML = this.rawSource
-    this.sourceTarget.innerHTML = Prism.highlight(this.rawSource, this.languageValue)
+    this.codeTarget.innerHTML = Prism.highlight(this.rawSource, this.languageValue)
   }
 
   async copy() {
