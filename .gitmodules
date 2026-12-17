@@ -3,4 +3,4 @@
   url = ../dummy.git
 [submodule "app/stylesheets"]
 	path = app/stylesheets
-	url = git@github.com:one-work/stylesheets.git
+	url = ../stylesheets.git
